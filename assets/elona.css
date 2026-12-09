@@ -1,0 +1,86 @@
+/* Style dùng chung cho website Elona */
+h1, h2, h3, .font-display { font-family: "Plus Jakarta Sans", "Be Vietnam Pro", "Noto Sans KR", system-ui, sans-serif; }
+.text-balance { text-wrap: balance; }
+
+/* Nhịp chuyển động chung: ngắn, dứt khoát, ease-out; chỉ animate transform / opacity */
+:root { --motion-fast: 140ms; --motion: 180ms; --motion-slow: 220ms; --ease-out: cubic-bezier(.2,.7,.2,1); }
+
+/* FAQ accordion: mở/đóng tức thì (không animate chiều cao),
+   nội dung hiện ra bằng opacity + dịch nhẹ để mắt theo kịp */
+.faq-body { display: grid; grid-template-rows: 0fr; }
+.faq-item.open .faq-body { grid-template-rows: 1fr; }
+.faq-body > div { opacity: 0; transform: translateY(-4px); }
+.faq-item.open .faq-body > div { opacity: 1; transform: none;
+  transition: opacity var(--motion-slow) var(--ease-out), transform var(--motion-slow) var(--ease-out); }
+.faq-icon { transition: transform var(--motion) var(--ease-out); }
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+
+/* Menu thả xuống "Chương trình" trên desktop */
+.nav-drop { position: relative; }
+.nav-drop-panel { opacity: 0; visibility: hidden; transform: translateY(6px);
+  transition: opacity var(--motion) var(--ease-out), transform var(--motion) var(--ease-out), visibility 0s linear var(--motion); }
+.nav-drop:hover .nav-drop-panel,
+.nav-drop:focus-within .nav-drop-panel { opacity: 1; visibility: visible; transform: translateY(0); transition-delay: 0s; }
+
+/* Neo cuộn không bị header che */
+section[id] { scroll-margin-top: 4.5rem; }
+
+/* Thuộc tính hidden luôn thắng các lớp display (grid, flex…) */
+[hidden] { display: none !important; }
+
+/* ---------- Trang bài test & khảo sát ---------- */
+.test-tab { display: flex; align-items: center; gap: .75rem; width: 100%; text-align: left;
+  border: 1.5px solid #e2e8f0; background: #fff; border-radius: 1rem; padding: .75rem .9rem;
+  color: #0B1F4B; transition: border-color var(--motion) var(--ease-out), background-color var(--motion) var(--ease-out), color var(--motion) var(--ease-out), box-shadow var(--motion) var(--ease-out); }
+.test-tab:hover { border-color: #1D5FD1; }
+.test-tab[aria-selected="true"] { border-color: #0B1F4B; background: #0B1F4B; color: #fff;
+  box-shadow: 0 2px 4px rgba(11,31,75,.05), 0 20px 40px -12px rgba(11,31,75,.18); }
+.test-tab:focus-visible { outline: 2px solid #1D5FD1; outline-offset: 2px; }
+
+.opt { position: relative; display: block; cursor: pointer; }
+.opt input { position: absolute; opacity: 0; pointer-events: none; }
+.opt-box { display: flex; align-items: flex-start; gap: .7rem; height: 100%;
+  border: 1.5px solid #e2e8f0; border-radius: .9rem; padding: .7rem .85rem;
+  background: #fff; font-size: .95rem; line-height: 1.5; color: #334155; transition: border-color var(--motion-fast) var(--ease-out), background-color var(--motion-fast) var(--ease-out), box-shadow var(--motion-fast) var(--ease-out); }
+.opt-key { flex-shrink: 0; display: grid; place-items: center; height: 1.6rem; width: 1.6rem;
+  border-radius: .5rem; background: #DCEEFF; color: #1D5FD1; font-size: .75rem; font-weight: 700; }
+.opt:hover .opt-box { border-color: #1D5FD1; }
+.opt input:checked + .opt-box { border-color: #1D5FD1; background: #EEF4FF; color: #0B1F4B;
+  box-shadow: 0 0 0 3px rgba(29,95,209,.12); }
+.opt input:checked + .opt-box .opt-key { background: #1D5FD1; color: #fff; }
+.opt input:focus-visible + .opt-box { outline: 2px solid #1D5FD1; outline-offset: 2px; }
+.opt input:disabled + .opt-box { cursor: default; }
+.opt.is-correct input + .opt-box { border-color: #13A3A0; background: #E8F8F7; box-shadow: none; }
+.opt.is-correct input + .opt-box .opt-key { background: #13A3A0; color: #fff; }
+.opt.is-wrong input + .opt-box { border-color: #f87171; background: #fef2f2; box-shadow: none; }
+.opt.is-wrong input + .opt-box .opt-key { background: #ef4444; color: #fff; }
+
+.q-card.is-missing { border-color: #fca5a5; box-shadow: 0 0 0 3px rgba(239,68,68,.12); }
+.band { transition: border-color var(--motion) var(--ease-out), background-color var(--motion) var(--ease-out), box-shadow var(--motion) var(--ease-out); }
+.band.is-active { border-color: #F5B83D; background: #FEF6E4; box-shadow: 0 0 0 3px rgba(245,184,61,.18); }
+
+/* ---------- Bộ lọc FAQ (trang Về Elona) ---------- */
+.faq-filter { border-color: #e2e8f0; background: #fff; color: #0B1F4B; transition-duration: var(--motion-fast); }
+.faq-filter:hover { border-color: #1D5FD1; color: #1D5FD1; }
+.faq-filter[aria-pressed="true"] { border-color: #0B1F4B; background: #0B1F4B; color: #fff; }
+.faq-filter:focus-visible { outline: 2px solid #1D5FD1; outline-offset: 2px; }
+
+/* ---------- Bản tiếng Hàn ---------- */
+/* Ngắt dòng theo từ (어절) thay vì giữa âm tiết, chuẩn trình bày tiếng Hàn */
+:lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
+html:lang(ko) h1, html:lang(ko) h2 { letter-spacing: -0.01em; }
+/* Tiếng Trung giản thể (zh/): chữ Latin vẫn dùng phông thương hiệu, chữ Hán dùng Noto Sans SC */
+html:lang(zh-Hans) body, html:lang(zh-Hans) .font-sans, html:lang(zh-Hans) input, html:lang(zh-Hans) select, html:lang(zh-Hans) textarea, html:lang(zh-Hans) button { font-family: "Be Vietnam Pro", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; }
+html:lang(zh-Hans) h1, html:lang(zh-Hans) h2, html:lang(zh-Hans) h3, html:lang(zh-Hans) .font-display { font-family: "Plus Jakarta Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; }
+html:lang(zh-Hans) .font-label { font-family: Inter, "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; }
+html:lang(zh-Hans) .uppercase { letter-spacing: .08em; }
+
+/* ---------- Giảm chuyển động (theo cài đặt hệ điều hành) ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { transition-duration: 1ms !important; transition-delay: 0s !important; }
+  /* bỏ hiệu ứng nhấc thẻ / trượt mũi tên khi rê chuột */
+  [class*="hover:-translate-"]:hover, .group:hover [class*="group-hover:translate-"] { --tw-translate-x: 0 !important; --tw-translate-y: 0 !important; }
+  [class*="active:scale-"]:active { --tw-scale-x: 1 !important; --tw-scale-y: 1 !important; }
+  .faq-body > div, .nav-drop-panel { transform: none !important; }
+}

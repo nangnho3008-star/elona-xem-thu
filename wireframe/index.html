@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Wireframe &amp; Prototype – Elona</title>
+  <link rel="icon" href="../assets/logo.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Inter:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/elona-ds.css" />
+  <style>
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{font-family:var(--e-font-body);background:#E9EEF5;color:var(--e-navy);display:flex;flex-direction:column}
+.vw-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:10px 18px;background:#fff;border-bottom:1px solid #E1E7F0}
+.vw-brand{display:flex;align-items:center;gap:10px;margin-right:auto;font:700 .95rem/1.2 var(--e-font-heading)}
+.vw-brand img{height:34px}.vw-brand small{display:block;font:500 .75rem var(--e-font-body);color:var(--e-muted)}
+.vw-seg{display:inline-flex;padding:3px;border-radius:999px;background:#EEF2F8;border:1px solid #E1E7F0}
+.vw-seg button{border:0;background:none;padding:8px 14px;border-radius:999px;font:600 .82rem var(--e-font-body);color:#4A5872;cursor:pointer;min-height:36px}
+.vw-seg button[aria-pressed=true]{background:var(--e-navy);color:#fff}
+.vw-seg button:focus-visible,.vw-bar a:focus-visible,.vw-chips button:focus-visible{outline:2px solid var(--e-blue);outline-offset:2px}
+.vw-toggle{display:inline-flex;align-items:center;gap:8px;font:600 .82rem var(--e-font-body);cursor:pointer}
+.vw-toggle input{width:18px;height:18px;accent-color:var(--e-blue)}
+.vw-bar a{font:600 .82rem var(--e-font-body);color:var(--e-blue);text-decoration:none}
+.vw-chips{display:flex;gap:6px;overflow-x:auto;padding:8px 18px;background:#F6F8FB;border-bottom:1px solid #E1E7F0;scrollbar-width:thin}
+.vw-chips button{flex:none;border:1px solid #D5DEEA;background:#fff;border-radius:999px;padding:6px 12px;font:600 .78rem var(--e-font-label);color:var(--e-navy);cursor:pointer}
+.vw-chips button:hover{border-color:var(--e-blue);color:var(--e-blue)}
+.vw-chips span{flex:none;align-self:center;font:600 .72rem var(--e-font-label);color:var(--e-muted);letter-spacing:.06em;text-transform:uppercase;margin-right:4px}
+.vw-stage{flex:1;min-height:0;display:flex;justify-content:center;align-items:flex-start;padding:16px;overflow:hidden}
+.vw-frame{position:relative;background:#fff;box-shadow:0 20px 50px -20px rgba(11,31,75,.35);overflow:hidden;border-radius:10px}
+.vw-frame iframe{border:0;display:block;transform-origin:0 0;background:#fff}
+.vw-frame.is-mobile{border-radius:36px;border:10px solid #0B1F4B;box-shadow:0 24px 60px -18px rgba(11,31,75,.45)}
+.vw-meta{position:absolute;right:28px;bottom:24px;font:600 .72rem var(--e-font-label);color:var(--e-muted);background:#fff;border-radius:8px;padding:4px 8px;box-shadow:var(--e-shadow-card)}
+</style>
+  <meta name="robots" content="noindex, nofollow" data-seo />
+</head>
+<body>
+  <header class="vw-bar">
+    <div class="vw-brand"><img src="../assets/logo.png" alt="Elona" /><div>Wireframe &amp; Prototype<small>Trang chủ · THPT Canada – TSC High School</small></div></div>
+    <div class="vw-seg" role="group" aria-label="Chọn trang"><button type="button" data-page="home">Trang chủ</button><button type="button" data-page="tsc">THPT Canada – TSC</button></div>
+    <div class="vw-seg" role="group" aria-label="Chế độ xem"><button type="button" data-device="desktop">Desktop</button><button type="button" data-device="mobile">Mobile</button></div>
+    <label class="vw-toggle"><input type="checkbox" id="notes" /> Chú thích khối</label>
+    <a id="open" href="trang-chu.html" target="_blank" rel="noopener">Mở trang riêng ↗</a>
+    <a href="../design-system.html">Design System</a>
+  </header>
+  <nav class="vw-chips" id="chips" aria-label="Đi tới section"></nav>
+  <main class="vw-stage" id="stage"><div class="vw-frame" id="frame"><iframe id="ifr" title="Xem thử wireframe"></iframe></div><span class="vw-meta" id="meta"></span></main>
+  <script>
+const PAGES = {"home": {"src": "trang-chu.html", "title": "Trang chủ", "sections": [["hero", "S1 Hero"], ["trust", "S2 Trust Bar"], ["mang-cot-loi", "S3 3 mảng cốt lõi"], ["lo-trinh", "S4 Lộ trình 4 bước"], ["loi-the", "S5 Lợi thế liên kết"], ["faq", "S6 FAQ nhanh"], ["dang-ky", "S7 Form chốt"]]}, "tsc": {"src": "tsc-high-school.html", "title": "THPT Canada – TSC", "sections": [["hero", "S1 Hero"], ["co-che", "S2 Cơ chế học"], ["ossd", "S3 Bằng OSSD"], ["vai-tro", "S4 Vai trò Elona"], ["lo-trinh", "S5 Lộ trình giai đoạn"], ["quy-trinh", "S6 Quy trình 4 bước"], ["dang-ky", "S7 Form tư vấn"]]}};
+const q = new URLSearchParams(location.search);
+let page = PAGES[q.get('p')] ? q.get('p') : 'home', device = q.get('d') === 'mobile' ? 'mobile' : 'desktop', notes = q.get('notes') !== '0';
+const ifr = document.getElementById('ifr'), frame = document.getElementById('frame'), stage = document.getElementById('stage');
+const meta = document.getElementById('meta'), chips = document.getElementById('chips'), open = document.getElementById('open');
+function press(group, val) { document.querySelectorAll(`[data-${group}]`).forEach(b => b.setAttribute('aria-pressed', String(b.dataset[group] === val))); }
+function layout() {
+  const W = stage.clientWidth - 32, Hh = stage.clientHeight - 32;
+  if (device === 'desktop') {
+    const w = 1280, s = Math.min(1, W / w);
+    frame.className = 'vw-frame'; frame.style.width = (w * s) + 'px'; frame.style.height = Hh + 'px';
+    ifr.style.width = w + 'px'; ifr.style.height = (Hh / s) + 'px'; ifr.style.transform = `scale(${s})`;
+    meta.textContent = `Desktop · 1280px · thu nhỏ ${Math.round(s * 100)}%`;
+  } else {
+    const h = Math.min(844, Hh - 20), w = Math.min(390, W - 20);
+    frame.className = 'vw-frame is-mobile'; frame.style.width = (w + 20) + 'px'; frame.style.height = (h + 20) + 'px';
+    ifr.style.width = w + 'px'; ifr.style.height = h + 'px'; ifr.style.transform = 'none';
+    meta.textContent = `Mobile · ${w}px`;
+  }
+}
+function sync() {
+  const p = PAGES[page];
+  const want = new URL(p.src, location.href).href;
+  if (ifr.src !== want) ifr.src = p.src;
+  open.href = p.src + (notes ? '' : '?notes=0');
+  document.title = `Wireframe · ${p.title} – Elona`;
+  chips.innerHTML = '<span>Đi tới</span>' + p.sections.map(([id, lb]) => `<button type="button" data-goto="${id}">${lb}</button>`).join('');
+  press('page', page); press('device', device);
+  history.replaceState(null, '', `?p=${page}&d=${device}${notes ? '' : '&notes=0'}`);
+  layout();
+}
+document.querySelectorAll('[data-page]').forEach(b => b.onclick = () => { page = b.dataset.page; sync(); });
+document.querySelectorAll('[data-device]').forEach(b => b.onclick = () => { device = b.dataset.device; sync(); });
+const nt = document.getElementById('notes'); nt.checked = notes;
+nt.onchange = () => { notes = nt.checked; ifr.contentWindow.postMessage({ type: 'wf-notes', on: notes }, '*'); sync(); };
+chips.onclick = e => { const b = e.target.closest('[data-goto]'); if (b) ifr.contentWindow.postMessage({ type: 'wf-goto', id: b.dataset.goto }, '*'); };
+ifr.addEventListener('load', () => ifr.contentWindow.postMessage({ type: 'wf-notes', on: notes }, '*'));
+addEventListener('resize', layout);
+sync();
+</script>
+</body>
+</html>

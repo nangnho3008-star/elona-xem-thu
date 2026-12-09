@@ -1,0 +1,124 @@
+/* =====================================================================
+   ELONA – giao diện phần bổ sung của form đăng ký (elona-leads.js)
+   Kênh liên hệ · Lịch tư vấn 1:1 · Đồng ý liên hệ · Trạng thái gửi · Màn hình xác nhận / dự phòng
+   Màu: navy #0B1F4B · brand #1D5FD1 · teal #13A3A0 · sky #DCEEFF · gold #F5B83D
+   ===================================================================== */
+.el-extra { display: grid; gap: 1rem; }
+.el-field { border: 0; margin: 0; padding: 0; min-width: 0; }
+.el-legend { display: flex; align-items: center; gap: .4rem; font-size: .875rem; font-weight: 600; margin-bottom: .5rem; padding: 0; }
+.el-sublabel { display: block; font-family: Inter, system-ui, sans-serif; font-size: .75rem; font-weight: 600; color: #475569; margin-bottom: .35rem; }
+.el-opt { font-weight: 400; color: #64748b; font-size: 13px; }
+.el-req { color: #dc2626; }
+.el-hint { margin-top: .5rem; font-size: .75rem; line-height: 1.5; color: #64748b; }
+.el-link { color: #1D5FD1; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; }
+.el-link:hover { color: #0B1F4B; }
+.el-ico { width: 1.1rem; height: 1.1rem; flex: none; }
+.el-ico--legend { color: #13A3A0; }
+.el-ico--lg { width: 1.75rem; height: 1.75rem; }
+
+/* Chip lựa chọn (kênh liên hệ, hình thức tư vấn) – vùng chạm ≥ 44px */
+.el-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.el-chip { position: relative; cursor: pointer; }
+.el-chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.el-chip span {
+  display: inline-flex; align-items: center; min-height: 44px; padding: .5rem .95rem; border-radius: 999px;
+  border: 1.5px solid #e2e8f0; background: #f8fafc; font-size: .875rem; font-weight: 500; color: #0B1F4B;
+  transition: border-color .15s cubic-bezier(.2,.7,.2,1), background .15s cubic-bezier(.2,.7,.2,1), box-shadow .15s cubic-bezier(.2,.7,.2,1);
+}
+.el-chip:hover span { border-color: #93b4ea; }
+.el-chip input:checked + span { border-color: #1D5FD1; background: #DCEEFF; font-weight: 600; }
+.el-chip input:checked + span::before { content: ''; width: .45rem; height: .45rem; border-radius: 50%; background: #1D5FD1; margin-right: .5rem; }
+.el-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(29, 95, 209, .35); }
+
+/* Khối đặt lịch */
+.el-booking { border: 1px solid #DCEEFF; background: linear-gradient(180deg, #f5f9ff, #fff); border-radius: 1.25rem; padding: 1rem; }
+.el-booking .el-chips { margin-bottom: .75rem; }
+.el-booking .el-chip span { background: #fff; }
+.el-grid2 { display: grid; gap: .75rem; grid-template-columns: 1fr; }
+@media (min-width: 480px) { .el-grid2 { grid-template-columns: 1fr 1fr; } }
+.el-grid2 select { min-height: 48px; }
+
+/* Đồng ý liên hệ */
+.el-consent { display: flex; align-items: flex-start; gap: .65rem; font-size: .8125rem; line-height: 1.5; color: #334155; cursor: pointer; }
+.el-consent input { width: 1.15rem; height: 1.15rem; margin-top: .1rem; flex: none; accent-color: #1D5FD1; }
+.el-consent .el-policy { color: #1D5FD1; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.el-consent .el-policy:hover { color: #0B1F4B; }
+.el-consent input[aria-invalid="true"] { outline: 2px solid #dc2626; outline-offset: 2px; }
+
+/* Lỗi từng ô */
+.el-err { margin-top: .4rem; font-size: .8125rem; color: #b91c1c; line-height: 1.45; }
+.lead-form [aria-invalid="true"]:not([type=checkbox]) { border-color: #dc2626 !important; background: #fff; }
+
+/* Bẫy spam: ẩn với người dùng, không dùng display:none để bot vẫn thấy */
+.el-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+
+/* Trạng thái gửi */
+.el-status { margin-top: .75rem; border-radius: 1rem; padding: .75rem 1rem; font-size: .875rem; line-height: 1.55; }
+.el-status--sending { display: flex; align-items: center; gap: .6rem; background: #DCEEFF; color: #0B1F4B; }
+.el-status--error { background: #fef2f2; color: #991b1b; }
+.el-status--fail { background: #fffbeb; border: 1px solid #fcd34d; color: #3f3f46; padding: 1rem; }
+.el-status--fail p + p, .el-status--fail .el-row { margin-top: .6rem; }
+.el-fail__title { display: flex; align-items: center; gap: .5rem; font-weight: 700; color: #92400e; }
+.el-fail__direct { font-weight: 600; color: #0B1F4B; margin-top: .9rem !important; }
+.el-spin { width: 1rem; height: 1rem; border-radius: 50%; border: 2px solid rgba(29, 95, 209, .25); border-top-color: #1D5FD1; animation: el-spin .8s linear infinite; flex: none; }
+@keyframes el-spin { to { transform: rotate(360deg); } }
+.lead-form [type=submit].el-sending { opacity: .75; cursor: progress; }
+.lead-form [type=submit]:disabled { cursor: progress; }
+
+/* Nút phụ */
+.el-row { display: flex; flex-wrap: wrap; gap: .5rem; }
+.el-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: 44px; padding: .55rem 1rem;
+  border-radius: .85rem; border: 1.5px solid #cbd5e1; background: #fff; color: #0B1F4B; font-weight: 600; font-size: .875rem; cursor: pointer;
+  text-decoration: none; transition: border-color .15s cubic-bezier(.2,.7,.2,1), background .15s cubic-bezier(.2,.7,.2,1);
+}
+.el-btn:hover { border-color: #1D5FD1; }
+.el-btn--primary { background: #1D5FD1; border-color: #1D5FD1; color: #fff; }
+.el-btn--primary:hover { background: #174fae; }
+.el-btn--block { width: 100%; }
+.el-btn:focus-visible, .el-cbtn:focus-visible, .el-link:focus-visible { outline: 3px solid rgba(29, 95, 209, .45); outline-offset: 2px; }
+
+/* Nút kênh liên hệ của trung tâm */
+.el-contacts { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: .5rem; margin-top: .6rem; }
+.el-cbtn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: 46px; padding: .55rem .8rem;
+  border-radius: .85rem; border: 1.5px solid #e2e8f0; background: #fff; color: #0B1F4B; font-weight: 600; font-size: .875rem;
+  text-decoration: none; cursor: pointer; transition: border-color .15s cubic-bezier(.2,.7,.2,1), background .15s cubic-bezier(.2,.7,.2,1); overflow-wrap: anywhere;
+}
+.el-cbtn__txt { display: flex; flex-direction: column; line-height: 1.25; text-align: left; }
+.el-cbtn__txt small { font-size: .75rem; font-weight: 500; color: #475569; white-space: nowrap; }
+.el-cbtn:hover { border-color: #1D5FD1; background: #f5f9ff; }
+.el-cbtn--zalo .el-ico { color: #1D5FD1; }
+.el-cbtn--kakao .el-ico { color: #a16207; }
+.el-cbtn--wechat .el-ico, .el-cbtn--phone .el-ico { color: #13A3A0; }
+.el-qr { margin: .25rem auto 0; border-radius: .75rem; border: 1px solid #e2e8f0; }
+
+/* Màn hình xác nhận */
+.el-confirm { text-align: center; padding: .5rem 0; outline: none; }
+.el-confirm__icon { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; margin: 0 auto; border-radius: 50%; background: #e7f7f6; color: #0f7f7d; }
+.el-confirm__title { margin-top: 1rem; font-family: 'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif; font-size: 1.2rem; font-weight: 700; color: #0B1F4B; line-height: 1.35; }
+.el-confirm__code { margin-top: .35rem; font-family: Inter, system-ui, sans-serif; font-size: .8125rem; color: #475569; }
+.el-confirm__code b { color: #0B1F4B; letter-spacing: .02em; }
+.el-summary { margin: 1.1rem 0 0; text-align: left; border-radius: 1rem; background: #f8fafc; border: 1px solid #eef2f7; padding: .35rem 1rem; }
+.el-summary div { display: grid; grid-template-columns: 7.5rem 1fr; gap: .75rem; padding: .55rem 0; border-top: 1px solid #eef2f7; font-size: .875rem; }
+.el-summary div:first-child { border-top: 0; }
+.el-summary dt { color: #64748b; }
+.el-summary dd { margin: 0; color: #0B1F4B; font-weight: 500; overflow-wrap: anywhere; }
+@media (max-width: 400px) { .el-summary div { grid-template-columns: 1fr; gap: .1rem; } }
+.el-confirm__text { margin-top: 1rem; font-size: .875rem; line-height: 1.6; color: #475569; }
+.el-confirm .el-btn--block { margin-top: 1rem; }
+.el-confirm__urgent { margin-top: 1.1rem; font-size: .8125rem; font-weight: 600; color: #0B1F4B; }
+.el-confirm__again { margin-top: 1.25rem; font-size: .875rem; }
+.el-demo { margin-top: 1rem; font-size: .75rem; color: #92400e; background: #fffbeb; border-radius: .75rem; padding: .5rem .75rem; }
+
+:lang(ko) .el-chip span, :lang(ko) .el-consent, :lang(ko) .el-confirm { word-break: keep-all; }
+
+@media (prefers-reduced-motion: reduce) {
+  .el-spin { animation-duration: 2s; }
+  .el-chip span, .el-btn, .el-cbtn { transition: none; }
+}
+
+/* Nút "Đến trung tâm": địa chỉ dài → chiếm cả hàng, cho phép xuống dòng */
+.el-cbtn--map { grid-column: 1 / -1; justify-content: flex-start; text-align: left; }
+.el-cbtn--map .el-cbtn__txt small { white-space: normal; }
+.el-cbtn--map .el-ico { color: #13A3A0; }

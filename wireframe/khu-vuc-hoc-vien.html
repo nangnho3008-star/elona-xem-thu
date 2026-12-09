@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Khu vực học viên & Khóa học – Elona (bản khung mẫu)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+<!--
+  =====================================================================
+  KHU VỰC HỌC VIÊN & KHÓA HỌC – BẢN KHUNG MẪU (1 file duy nhất)
+  ---------------------------------------------------------------------
+  • Mở file này bằng trình duyệt (Chrome, Edge, Safari…) là xem được ngay.
+  • MUỐN SỬA CHỮ CỦA KHÓA HỌC: kéo xuống cuối file, tìm khối
+      "PHẦN 1 – DỮ LIỆU KHÓA HỌC (SỬA CHỮ Ở ĐÂY)"
+    và sửa phần chữ nằm giữa hai dấu nháy '…'. Không xoá dấu nháy, dấu phẩy.
+  • MUỐN SỬA CHỮ GIỚI THIỆU ĐẦU TRANG: tìm "PHẦN GIỚI THIỆU" ngay bên dưới.
+  • Đây là bản mẫu: chưa có đăng nhập thật, form đăng ký chưa gửi dữ liệu đi.
+  =====================================================================
+-->
+<style>
+  /* ---------- Màu & chữ của Elona ---------- */
+  :root {
+    --navy: #0B1F4B; --brand: #1D5FD1; --teal: #13A3A0; --ice: #DCEEFF; --white: #FFFFFF; --gold: #F5B83D;
+    --ink-2: #475569; --ink-3: #64748B; --line: #E2E8F0; --bg-soft: #F6F9FE;
+    --rose: #E11D48; --rose-bg: #FFE4E9; --teal-bg: #E3F6F5; --gold-bg: #FEF6E4; --gold-ink: #8A5A00; --brand-bg: #EAF1FD;
+    --radius: 18px;
+    --shadow: 0 1px 2px rgba(11,31,75,.05), 0 10px 28px -12px rgba(11,31,75,.18);
+    --ease-out: cubic-bezier(.2,.7,.2,1);
+    --font-body: 'Be Vietnam Pro', 'Segoe UI', Roboto, Arial, sans-serif;
+    --font-head: 'Plus Jakarta Sans', 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
+    --font-label: 'Inter', 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-family: var(--font-body); color: var(--navy); background: var(--white); line-height: 1.6; }
+  h1, h2, h3 { font-family: var(--font-head); line-height: 1.25; margin: 0; letter-spacing: -.01em; }
+  button, input, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; border-radius: 8px; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* ---------- Dải báo "bản mẫu" ---------- */
+  .demo-bar { background: var(--gold-bg); color: var(--gold-ink); font-size: .8125rem; text-align: center; padding: 8px 16px; border-bottom: 1px solid #F8DFA6; }
+
+  /* ---------- Phần giới thiệu ---------- */
+  .hero { background: linear-gradient(135deg, var(--ice) 0%, var(--white) 55%, #EEF4FF 100%); padding: 48px 0 36px; }
+  .eyebrow { font-family: var(--font-label); font-size: .75rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); margin: 0; }
+  .hero h1 { margin-top: 10px; font-size: clamp(1.9rem, 1.4rem + 2.2vw, 3rem); font-weight: 800; }
+  .hero p.lead { margin: 14px 0 0; max-width: 720px; font-size: clamp(1rem, .95rem + .3vw, 1.125rem); color: var(--ink-2); }
+  .hero-notes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; padding: 0; list-style: none; }
+  .hero-notes li { display: inline-flex; align-items: center; gap: 8px; background: var(--white); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: .875rem; color: var(--ink-2); }
+  .dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+
+  /* ---------- Thanh công cụ: lọc + chế độ xem ---------- */
+  .toolbar { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: saturate(1.4) blur(6px); }
+  .toolbar .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-top: 12px; padding-bottom: 12px; }
+  .group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
+  .group-label { font-family: var(--font-label); font-size: .6875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); margin-right: 4px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--white); font-size: .875rem; font-weight: 600; color: var(--ink-2); cursor: pointer; transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), color 180ms var(--ease-out), transform 140ms var(--ease-out); }
+  .chip:hover { border-color: var(--brand); color: var(--brand); }
+  .chip:active { transform: scale(.97); }
+  .chip[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: var(--white); }
+  .chip .code { font-family: var(--font-label); font-size: .625rem; font-weight: 700; padding: 2px 6px; border-radius: 6px; }
+  .seg { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 14px; }
+  .seg button { min-height: 36px; padding: 0 12px; border: 0; border-radius: 10px; background: transparent; font-size: .8125rem; font-weight: 600; color: var(--ink-2); cursor: pointer; transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out); }
+  .seg button[aria-pressed="true"] { background: var(--white); color: var(--navy); box-shadow: 0 1px 3px rgba(11,31,75,.12); }
+
+  /* ---------- Danh sách khóa học ---------- */
+  .courses { padding: 36px 0 72px; background: var(--white); }
+  .result-line { margin: 0 0 18px; font-size: .9375rem; color: var(--ink-3); }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; }
+  @media (min-width: 680px)  { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1040px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+  .card { position: relative; display: flex; flex-direction: column; min-width: 0; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; animation: card-in 200ms var(--ease-out) both; }
+  @keyframes card-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .card-top { height: 6px; }
+  .card-body { display: flex; flex-direction: column; gap: 12px; padding: 20px 20px 22px; flex: 1; }
+  .card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+  .lang-tag { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-label); font-size: .6875rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; }
+  .status { display: inline-flex; align-items: center; gap: 6px; flex: none; font-family: var(--font-label); font-size: .75rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+  .status--open { background: var(--teal-bg); color: #0E7C7A; }
+  .status--locked { background: #F1F5F9; color: var(--ink-2); }
+  .card h3 { font-size: 1.125rem; font-weight: 700; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+  .meta li { font-family: var(--font-label); font-size: .75rem; font-weight: 600; color: var(--ink-2); background: var(--bg-soft); border: 1px solid var(--line); border-radius: 8px; padding: 3px 8px; }
+  .desc { margin: 0; font-size: .9375rem; color: var(--ink-2); }
+
+  /* Vùng chỗ chờ nội dung */
+  .placeholder { border: 1.5px dashed #C7D5EA; border-radius: 14px; background: var(--bg-soft); padding: 14px; }
+  .placeholder-title { margin: 0 0 8px; font-family: var(--font-label); font-size: .6875rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+  .ph-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+  .ph-list li { display: flex; align-items: center; gap: 10px; font-size: .875rem; color: var(--ink-2); }
+  .ph-icon { width: 28px; height: 28px; flex: none; border-radius: 8px; display: grid; place-items: center; background: var(--white); border: 1px solid var(--line); }
+  .ph-soon { margin-left: auto; font-family: var(--font-label); font-size: .6875rem; font-weight: 600; color: var(--ink-3); white-space: nowrap; }
+  .lock-box { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; padding: 18px 12px; }
+  .lock-circle { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--white); border: 1px solid var(--line); color: var(--ink-3); }
+  .lock-box p { margin: 0; font-size: .875rem; color: var(--ink-2); max-width: 280px; }
+  .skeleton { display: grid; gap: 6px; width: 100%; max-width: 240px; }
+  .skeleton span { display: block; height: 8px; border-radius: 6px; background: #E5ECF6; }
+
+  .card-foot { margin-top: auto; padding-top: 4px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 46px; padding: 0 18px; border-radius: 999px; border: 0; font-weight: 700; font-size: .9375rem; cursor: pointer; transition: background-color 180ms var(--ease-out), transform 140ms var(--ease-out); }
+  .btn:active { transform: scale(.98); }
+  .btn--primary { background: var(--navy); color: var(--white); }
+  .btn--primary:hover { background: #132C63; }
+  .btn--gold { background: var(--gold); color: var(--navy); }
+  .btn--gold:hover { background: #F0A91C; }
+  .btn--ghost { background: var(--white); color: var(--navy); border: 1px solid var(--line); width: auto; }
+  .btn--ghost:hover { border-color: var(--brand); color: var(--brand); }
+
+  .empty { display: none; text-align: center; padding: 48px 16px; border: 1.5px dashed var(--line); border-radius: var(--radius); color: var(--ink-3); }
+
+  /* ---------- Hộp thoại (xem trước giáo trình, đăng ký) ---------- */
+  dialog { width: min(560px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 0; border-radius: 22px; box-shadow: 0 24px 60px -12px rgba(11,31,75,.35); color: var(--navy); }
+  dialog::backdrop { background: rgba(11,31,75,.45); }
+  dialog[open] { animation: dlg-in 200ms var(--ease-out); }
+  dialog[open]::backdrop { animation: fade-in 200ms var(--ease-out); }
+  @keyframes dlg-in { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: none; } }
+  @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+  .dlg-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 22px 22px 0; }
+  .dlg-head h2 { font-size: 1.25rem; font-weight: 800; }
+  .dlg-sub { margin: 6px 0 0; font-size: .875rem; color: var(--ink-3); }
+  .x { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--white); cursor: pointer; display: grid; place-items: center; }
+  .x:hover { border-color: var(--brand); color: var(--brand); }
+  .dlg-body { padding: 18px 22px 22px; overflow-y: auto; }
+  .dlg-body .ph-list li { padding: 10px 12px; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 12px; }
+  .dlg-note { margin: 14px 0 0; font-size: .8125rem; color: var(--ink-3); }
+
+  .field { display: grid; gap: 6px; margin-bottom: 14px; }
+  .field label { font-size: .875rem; font-weight: 600; }
+  .field .req { color: #DC2626; }
+  .field input, .field select { width: 100%; min-height: 46px; padding: 10px 14px; border-radius: 12px; border: 1px solid #CBD5E1; background: #F8FAFC; transition: border-color 180ms var(--ease-out), background-color 180ms var(--ease-out); }
+  .field input:focus, .field select:focus { outline: none; border-color: var(--brand); background: var(--white); box-shadow: 0 0 0 4px rgba(29,95,209,.12); }
+  .field input[aria-invalid="true"] { border-color: #DC2626; }
+  .err { margin: 0; font-size: .8125rem; color: #B91C1C; }
+  .hint { margin: 0; font-size: .75rem; color: var(--ink-3); }
+  .done { text-align: center; padding: 8px 0 4px; }
+  .done .tick { width: 52px; height: 52px; margin: 0 auto 12px; border-radius: 50%; display: grid; place-items: center; background: var(--teal-bg); color: #0E7C7A; }
+  .done p { margin: 8px 0 0; color: var(--ink-2); font-size: .9375rem; }
+
+  footer.note { padding: 24px 0 40px; border-top: 1px solid var(--line); font-size: .8125rem; color: var(--ink-3); }
+
+  /* Người dùng bật "giảm chuyển động" trong máy → tắt hiệu ứng */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+  @media (max-width: 520px) {
+    .toolbar { position: static; }
+    .group { width: 100%; }
+    .seg { width: 100%; }
+    .seg button { flex: 1 1 auto; }
+  }
+</style>
+  <meta name="robots" content="noindex, nofollow" data-seo />
+</head>
+<body>
+
+<p class="demo-bar"><strong>Bản khung mẫu:</strong> nội dung khóa học đang được biên soạn. Chưa có đăng nhập thật, form chưa gửi dữ liệu đi.</p>
+
+<!-- ===================== PHẦN GIỚI THIỆU (sửa chữ trực tiếp ở đây) ===================== -->
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Elona Centre · Khu vực học viên</p>
+    <h1>Khu vực học viên &amp; Khóa học</h1>
+    <p class="lead">Nơi học viên Elona xem khóa học của mình, bài giảng, tài liệu và bài tập theo lộ trình. Khóa học được mở sau khi bạn đăng ký và trung tâm xác nhận.</p>
+    <ul class="hero-notes" aria-label="Các ngôn ngữ">
+      <li><span class="dot" style="background:var(--brand)"></span>Tiếng Anh · IELTS / CEFR</li>
+      <li><span class="dot" style="background:var(--teal)"></span>Tiếng Hàn · TOPIK</li>
+      <li><span class="dot" style="background:var(--rose)"></span>Tiếng Trung · HSK</li>
+      <li><span class="dot" style="background:var(--gold)"></span>Tiếng Việt cho người nước ngoài</li>
+    </ul>
+  </div>
+</header>
+
+<!-- ===================== THANH LỌC & CHẾ ĐỘ XEM THỬ ===================== -->
+<nav class="toolbar" aria-label="Bộ lọc khóa học">
+  <div class="wrap">
+    <div class="group" role="group" aria-label="Lọc theo ngôn ngữ" id="lang-filter"></div>
+    <div class="group">
+      <span class="group-label" id="mode-label">Xem thử</span>
+      <div class="seg" role="group" aria-labelledby="mode-label" id="mode-switch">
+        <button type="button" data-mode="data" aria-pressed="true">Theo dữ liệu mẫu</button>
+        <button type="button" data-mode="unlocked" aria-pressed="false">Xem mẫu đã mở khóa</button>
+        <button type="button" data-mode="locked" aria-pressed="false">Xem mẫu chưa mở khóa</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== DANH SÁCH KHÓA HỌC ===================== -->
+<main class="courses">
+  <div class="wrap">
+    <p class="result-line" id="result-line" aria-live="polite"></p>
+    <div class="grid" id="course-grid"></div>
+    <div class="empty" id="empty">Chưa có khóa học nào cho lựa chọn này.</div>
+  </div>
+</main>
+
+<footer class="note">
+  <div class="wrap">Elona Centre – bản khung mẫu giao diện Khu vực học viên. Nội dung bài học, tài liệu và bài tập sẽ được cập nhật khi giáo trình hoàn thiện.</div>
+</footer>
+
+<!-- ===================== HỘP THOẠI: XEM TRƯỚC KHU VỰC HỌC ===================== -->
+<dialog id="dlg-learn" aria-labelledby="learn-title">
+  <div class="dlg-head">
+    <div>
+      <h2 id="learn-title">Khu vực học</h2>
+      <p class="dlg-sub" id="learn-sub"></p>
+    </div>
+    <button type="button" class="x" data-close aria-label="Đóng">✕</button>
+  </div>
+  <div class="dlg-body">
+    <ul class="ph-list" id="learn-list"></ul>
+    <p class="dlg-note">Giáo trình đang được biên soạn. Khi có nội dung, mỗi mục ở trên sẽ mở ra bài học, tài liệu hoặc bài tập tương ứng.</p>
+  </div>
+</dialog>
+
+<!-- ===================== HỘP THOẠI: ĐĂNG KÝ ===================== -->
+<dialog id="dlg-register" aria-labelledby="reg-title">
+  <div class="dlg-head">
+    <div>
+      <h2 id="reg-title">Đăng ký khóa học</h2>
+      <p class="dlg-sub">Để lại thông tin, Elona sẽ liên hệ tư vấn lịch học và học phí.</p>
+    </div>
+    <button type="button" class="x" data-close aria-label="Đóng">✕</button>
+  </div>
+  <div class="dlg-body">
+    <form id="reg-form" novalidate>
+      <div class="field">
+        <label for="f-name">Họ và tên <span class="req">*</span></label>
+        <input id="f-name" name="name" autocomplete="name" placeholder="VD: Nguyễn Văn An" aria-describedby="e-name" />
+        <p class="err" id="e-name" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-contact">Số điện thoại hoặc Email <span class="req">*</span></label>
+        <input id="f-contact" name="contact" autocomplete="tel" placeholder="VD: 0901 234 567 hoặc ban@email.com" aria-describedby="e-contact" />
+        <p class="err" id="e-contact" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-course">Ngôn ngữ / Khóa học quan tâm</label>
+        <select id="f-course" name="course"></select>
+      </div>
+      <button type="submit" class="btn btn--gold">Gửi đăng ký</button>
+      <p class="hint" style="margin-top:10px">Bản mẫu: thông tin chưa được gửi đi. Khi ghép vào website, form này sẽ dùng hệ thống nhận đăng ký của Elona.</p>
+    </form>
+    <div class="done" id="reg-done" hidden>
+      <div class="tick" aria-hidden="true">✓</div>
+      <h2>Đã ghi nhận (bản mẫu)</h2>
+      <p id="reg-done-text"></p>
+      <button type="button" class="btn btn--ghost" data-close style="margin-top:16px">Đóng</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+/* =====================================================================
+   PHẦN 1 – DỮ LIỆU KHÓA HỌC (SỬA CHỮ Ở ĐÂY)
+   ---------------------------------------------------------------------
+   Mỗi khóa học là một khối { … }. Ý nghĩa từng dòng:
+     ma        : mã khóa học, không trùng nhau (VD 'KOR-TOPIK1-L1')
+     ngonNgu   : chỉ được ghi 1 trong 4 chữ: 'anh', 'han', 'trung', 'viet'
+     ten       : tên khóa học hiển thị
+     capDo     : cấp độ (VD 'Sơ cấp 1', 'A1')
+     chungChi  : chứng chỉ định hướng (VD 'TOPIK I')
+     trangThai : 'unlocked' = Đã mở khóa · 'locked' = Chưa mở khóa
+     moTa      : mô tả ngắn 1–2 câu
+     ghiChu    : ghi chú cho phần "chỗ chờ" (nội dung sắp cập nhật)
+   Thêm khóa mới: chép nguyên một khối { … }, dán xuống dưới và sửa chữ.
+   Nhớ giữ dấu phẩy "," sau mỗi khối.
+   ===================================================================== */
+const KHOA_HOC = [
+  // ----- TIẾNG ANH -----
+  { ma: 'ENG-FOUND-A1', ngonNgu: 'anh', ten: 'Tiếng Anh Nền tảng', capDo: 'CEFR A1', chungChi: 'CEFR', trangThai: 'unlocked',
+    moTa: 'Phát âm, từ vựng và mẫu câu giao tiếp hằng ngày cho người bắt đầu.',
+    ghiChu: 'Bài giảng và bài tập đang được biên soạn.' },
+  { ma: 'ENG-IELTS-B1', ngonNgu: 'anh', ten: 'Tiếng Anh Luyện thi IELTS', capDo: 'B1 · mục tiêu Band 5.0–6.0', chungChi: 'IELTS', trangThai: 'locked',
+    moTa: 'Luyện 4 kỹ năng theo dạng bài IELTS, chữa bài Viết và Nói theo tiêu chí chấm.',
+    ghiChu: 'Đề luyện và bài mẫu sẽ cập nhật.' },
+  { ma: 'ENG-IELTS-B2', ngonNgu: 'anh', ten: 'Tiếng Anh Luyện thi IELTS', capDo: 'B2 · mục tiêu Band 6.5+', chungChi: 'IELTS', trangThai: 'locked',
+    moTa: 'Nâng cao chiến thuật làm bài và độ chính xác ngôn ngữ cho người đã có nền tảng.',
+    ghiChu: 'Đề luyện và bài mẫu sẽ cập nhật.' },
+
+  // ----- TIẾNG HÀN -----
+  { ma: 'KOR-TOPIK1-L1', ngonNgu: 'han', ten: 'Tiếng Hàn Sơ cấp 1', capDo: 'Sơ cấp 1', chungChi: 'TOPIK I', trangThai: 'unlocked',
+    moTa: 'Hangul, phát âm và giao tiếp cơ bản: chào hỏi, giới thiệu, mua sắm, sinh hoạt hằng ngày.',
+    ghiChu: 'Giáo án 40 buổi đang được giáo viên duyệt.' },
+  { ma: 'KOR-TOPIK1-L2', ngonNgu: 'han', ten: 'Tiếng Hàn Sơ cấp 2', capDo: 'Sơ cấp 2', chungChi: 'TOPIK I', trangThai: 'locked',
+    moTa: 'Mở rộng ngữ pháp và từ vựng sơ cấp, luyện đọc – nghe theo dạng TOPIK I.',
+    ghiChu: 'Nội dung sẽ cập nhật sau Sơ cấp 1.' },
+  { ma: 'KOR-TOPIK2-L3', ngonNgu: 'han', ten: 'Tiếng Hàn Trung cấp 3', capDo: 'Trung cấp 3', chungChi: 'TOPIK II', trangThai: 'locked',
+    moTa: 'Ngữ pháp trung cấp, đọc văn bản dài hơn và viết đoạn văn theo dạng TOPIK II.',
+    ghiChu: 'Nội dung sẽ cập nhật.' },
+
+  // ----- TIẾNG TRUNG -----
+  { ma: 'CHN-HSK-1', ngonNgu: 'trung', ten: 'Tiếng Trung HSK 1', capDo: 'HSK 1', chungChi: 'HSK', trangThai: 'unlocked',
+    moTa: 'Pinyin, thanh điệu, chữ Hán cơ bản và hội thoại đơn giản.',
+    ghiChu: 'Bài giảng và bài tập đang được biên soạn.' },
+  { ma: 'CHN-HSK-2', ngonNgu: 'trung', ten: 'Tiếng Trung HSK 2', capDo: 'HSK 2', chungChi: 'HSK', trangThai: 'locked',
+    moTa: 'Mở rộng từ vựng, mẫu câu và luyện nghe – đọc theo dạng HSK 2.',
+    ghiChu: 'Nội dung sẽ cập nhật.' },
+  { ma: 'CHN-HSK-3', ngonNgu: 'trung', ten: 'Tiếng Trung HSK 3', capDo: 'HSK 3', chungChi: 'HSK', trangThai: 'locked',
+    moTa: 'Câu phức, đọc đoạn văn và viết câu bằng chữ Hán theo dạng HSK 3.',
+    ghiChu: 'Nội dung sẽ cập nhật.' },
+
+  // ----- TIẾNG VIỆT CHO NGƯỜI NƯỚC NGOÀI -----
+  { ma: 'VIE-LV-1', ngonNgu: 'viet', ten: 'Tiếng Việt cho người nước ngoài', capDo: 'Bậc 1', chungChi: 'Khung năng lực tiếng Việt', trangThai: 'unlocked',
+    moTa: 'Bảng chữ cái, 6 thanh điệu và giao tiếp trong sinh hoạt hằng ngày.',
+    ghiChu: 'Bài giảng và bài tập đang được biên soạn.' },
+  { ma: 'VIE-LV-2', ngonNgu: 'viet', ten: 'Tiếng Việt cho người nước ngoài', capDo: 'Bậc 2', chungChi: 'Khung năng lực tiếng Việt', trangThai: 'locked',
+    moTa: 'Đọc – viết văn bản thông dụng, giao tiếp trong môi trường làm việc.',
+    ghiChu: 'Nội dung sẽ cập nhật.' },
+  { ma: 'VIE-LV-3', ngonNgu: 'viet', ten: 'Tiếng Việt cho người nước ngoài', capDo: 'Bậc 3', chungChi: 'Khung năng lực tiếng Việt', trangThai: 'locked',
+    moTa: 'Tiếng Việt học thuật: đọc tài liệu, viết báo cáo, thuyết trình.',
+    ghiChu: 'Nội dung sẽ cập nhật.' },
+];
+
+/* Các mục sẽ có trong khu vực học của MỖI khóa (hiện là chỗ chờ). Sửa chữ tuỳ ý. */
+const MUC_KHU_HOC = [
+  { icon: '📘', ten: 'Bài giảng theo buổi' },
+  { icon: '📄', ten: 'Tài liệu & từ vựng' },
+  { icon: '✍️', ten: 'Bài tập về nhà' },
+  { icon: '🎧', ten: 'Luyện nghe & phát âm' },
+  { icon: '📈', ten: 'Lộ trình & tiến độ' },
+];
+
+/* =====================================================================
+   PHẦN 2 – CHỮ TRÊN GIAO DIỆN (sửa nếu muốn đổi cách gọi)
+   ===================================================================== */
+const NGON_NGU = {
+  tatca: { ten: 'Tất cả' },
+  anh:   { ten: 'Tiếng Anh',  ma: 'EN', mau: 'var(--brand)', nen: 'var(--brand-bg)', chu: 'var(--brand)' },
+  han:   { ten: 'Tiếng Hàn',  ma: 'KR', mau: 'var(--teal)',  nen: 'var(--teal-bg)',  chu: '#0E7C7A' },
+  trung: { ten: 'Tiếng Trung', ma: 'CN', mau: 'var(--rose)',  nen: 'var(--rose-bg)',  chu: '#BE123C' },
+  viet:  { ten: 'Tiếng Việt', ma: 'VN', mau: 'var(--gold)',  nen: 'var(--gold-bg)',  chu: 'var(--gold-ink)' },
+};
+const CHU = {
+  daMo: 'Đã mở khóa', chuaMo: 'Chưa mở khóa',
+  vaoHoc: 'Vào khu vực học', dangKy: 'Đăng ký',
+  thongBaoKhoa: 'Nội dung khóa học sẽ được mở sau khi đăng ký.',
+  sapCapNhat: 'Sắp cập nhật',
+};
+
+/* =====================================================================
+   PHẦN 3 – XỬ LÝ (thường không cần sửa)
+   ===================================================================== */
+(function () {
+  'use strict';
+  const $ = (s) => document.querySelector(s);
+  const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const state = { lang: 'tatca', mode: 'data' };
+
+  // Trạng thái hiển thị: theo dữ liệu, hoặc ép tất cả "mở"/"khóa" để xem thử giao diện
+  const isOpen = (k) => state.mode === 'unlocked' ? true : state.mode === 'locked' ? false : k.trangThai === 'unlocked';
+
+  const ICON_LOCK = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
+  const ICON_OPEN = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>';
+
+  /* ---------- Nút lọc ngôn ngữ ---------- */
+  function renderFilter() {
+    $('#lang-filter').innerHTML = Object.entries(NGON_NGU).map(([key, n]) => {
+      const code = n.ma ? `<span class="code" style="background:${n.nen};color:${n.chu}">${n.ma}</span>` : '';
+      return `<button type="button" class="chip" data-lang="${key}" aria-pressed="${key === state.lang}">${code}${esc(n.ten)}</button>`;
+    }).join('');
+  }
+
+  /* ---------- Thẻ khóa học ---------- */
+  function card(k) {
+    const n = NGON_NGU[k.ngonNgu] || NGON_NGU.anh;
+    const open = isOpen(k);
+    const meta = `<ul class="meta"><li>${esc(k.capDo)}</li><li>${esc(k.chungChi)}</li></ul>`;
+    const head = `
+      <div class="card-head">
+        <span class="lang-tag" style="background:${n.nen};color:${n.chu}">${n.ma} · ${esc(n.ten)}</span>
+        <span class="status ${open ? 'status--open' : 'status--locked'}">${open ? ICON_OPEN : ICON_LOCK.replace(/20/g, '14')}${open ? CHU.daMo : CHU.chuaMo}</span>
+      </div>
+      <h3>${esc(k.ten)}</h3>${meta}
+      <p class="desc">${esc(k.moTa)}</p>`;
+
+    // Khóa CHƯA MỞ: không hiện danh mục nội dung, chỉ hiện khung chờ chung
+    const body = open
+      ? `<div class="placeholder">
+           <p class="placeholder-title">Nội dung khóa học</p>
+           <ul class="ph-list">${MUC_KHU_HOC.slice(0, 3).map((m) => `<li><span class="ph-icon" aria-hidden="true">${m.icon}</span>${esc(m.ten)}<span class="ph-soon">${CHU.sapCapNhat}</span></li>`).join('')}</ul>
+           <p class="hint" style="margin-top:10px">${esc(k.ghiChu)}</p>
+         </div>`
+      : `<div class="placeholder lock-box">
+           <span class="lock-circle">${ICON_LOCK}</span>
+           <p><strong>${CHU.thongBaoKhoa}</strong></p>
+           <div class="skeleton" aria-hidden="true"><span style="width:90%"></span><span style="width:70%"></span><span style="width:80%"></span></div>
+         </div>`;
+
+    const btn = open
+      ? `<button type="button" class="btn btn--primary" data-learn="${esc(k.ma)}">${CHU.vaoHoc} →</button>`
+      : `<button type="button" class="btn btn--gold" data-register="${esc(k.ma)}">${CHU.dangKy}</button>`;
+
+    return `<article class="card" aria-label="${esc(k.ten)} – ${open ? CHU.daMo : CHU.chuaMo}">
+      <div class="card-top" style="background:${n.mau}"></div>
+      <div class="card-body">${head}${body}<div class="card-foot">${btn}</div></div>
+    </article>`;
+  }
+
+  function render() {
+    const list = KHOA_HOC.filter((k) => state.lang === 'tatca' || k.ngonNgu === state.lang);
+    $('#course-grid').innerHTML = list.map(card).join('');
+    $('#empty').style.display = list.length ? 'none' : 'block';
+    const opened = list.filter(isOpen).length;
+    $('#result-line').textContent = `${list.length} khóa học · ${opened} đã mở khóa · ${list.length - opened} chưa mở khóa`;
+  }
+
+  /* ---------- Hộp thoại ---------- */
+  let lastFocus = null;
+  function openDialog(d) { lastFocus = document.activeElement; d.showModal(); }
+  function closeDialog(d) { d.close(); }
+  document.querySelectorAll('dialog').forEach((d) => {
+    d.addEventListener('close', () => { if (lastFocus) lastFocus.focus(); });
+    d.addEventListener('click', (e) => { if (e.target === d) closeDialog(d); });   // bấm ra ngoài để đóng
+    d.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', () => closeDialog(d)));
+  });
+
+  function openLearn(ma) {
+    const k = KHOA_HOC.find((x) => x.ma === ma); if (!k || !isOpen(k)) return;   // kiểm tra lại: khóa chưa mở thì không mở khu học
+    $('#learn-title').textContent = k.ten;
+    $('#learn-sub').textContent = `${k.capDo} · ${k.chungChi}`;
+    $('#learn-list').innerHTML = MUC_KHU_HOC.map((m) => `<li><span class="ph-icon" aria-hidden="true">${m.icon}</span>${esc(m.ten)}<span class="ph-soon">${CHU.sapCapNhat}</span></li>`).join('');
+    openDialog($('#dlg-learn'));
+  }
+
+  function openRegister(ma) {
+    const sel = $('#f-course');
+    sel.innerHTML = Object.entries(NGON_NGU).filter(([key]) => key !== 'tatca').map(([key, n]) =>
+      `<optgroup label="${esc(n.ten)}">${KHOA_HOC.filter((k) => k.ngonNgu === key).map((k) => `<option value="${esc(k.ma)}">${esc(k.ten)} – ${esc(k.capDo)}</option>`).join('')}</optgroup>`
+    ).join('') + '<option value="tu-van">Chưa chắc – cần tư vấn</option>';
+    sel.value = ma || 'tu-van';
+    $('#reg-form').hidden = false; $('#reg-done').hidden = true; $('#reg-form').reset(); sel.value = ma || 'tu-van';
+    ['name', 'contact'].forEach((f) => setErr(f, ''));
+    openDialog($('#dlg-register'));
+    setTimeout(() => $('#f-name').focus(), 50);
+  }
+
+  function setErr(field, msg) {
+    const input = $('#f-' + field), p = $('#e-' + field);
+    p.textContent = msg; p.hidden = !msg; input.setAttribute('aria-invalid', msg ? 'true' : 'false');
+  }
+
+  $('#reg-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = $('#f-name').value.trim(), contact = $('#f-contact').value.trim();
+    const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact);
+    const isPhone = /^\+?[\d\s.-]{8,16}$/.test(contact) && contact.replace(/\D/g, '').length >= 8;
+    setErr('name', name ? '' : 'Vui lòng nhập họ và tên.');
+    setErr('contact', !contact ? 'Vui lòng nhập số điện thoại hoặc email.' : (isEmail || isPhone) ? '' : 'Số điện thoại hoặc email chưa đúng định dạng.');
+    if (!name || !(isEmail || isPhone)) { (name ? $('#f-contact') : $('#f-name')).focus(); return; }
+    const sel = $('#f-course');
+    $('#reg-done-text').textContent = `Cảm ơn ${name}. Bạn quan tâm: ${sel.options[sel.selectedIndex].text}. Đây là bản mẫu nên thông tin chưa được gửi tới Elona.`;
+    $('#reg-form').hidden = true; $('#reg-done').hidden = false;
+  });
+
+  /* ---------- Sự kiện ---------- */
+  $('#lang-filter').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-lang]'); if (!b) return;
+    state.lang = b.dataset.lang; renderFilter(); render();
+  });
+  $('#mode-switch').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-mode]'); if (!b) return;
+    state.mode = b.dataset.mode;
+    document.querySelectorAll('#mode-switch [data-mode]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    render();
+  });
+  $('#course-grid').addEventListener('click', (e) => {
+    const l = e.target.closest('[data-learn]'); if (l) return openLearn(l.dataset.learn);
+    const r = e.target.closest('[data-register]'); if (r) return openRegister(r.dataset.register);
+  });
+
+  renderFilter(); render();
+})();
+</script>
+</body>
+</html>

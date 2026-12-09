@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiến thức học viên – Thư viện học tập Elona</title>
+  <meta name="description" content="Từ vựng, mẫu câu, mẹo luyện IELTS, TOPIK, HSK, Tiếng Việt và mini-quiz miễn phí; khu học tập riêng cho học viên đã đăng ký khóa tại Elona." />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Inter:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/elona-config.js"></script>
+  <link rel="stylesheet" href="assets/elona.css" />
+  <link rel="stylesheet" href="assets/elona-leads.css" />
+  <link rel="stylesheet" href="assets/kien-thuc/kt.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+  <meta name="robots" content="noindex, nofollow" data-seo />
+</head>
+<body class="font-sans text-navy bg-white antialiased">
+
+  <!-- ===================== HEADER (dùng chung) ===================== -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2" aria-label="Elona – Trang chủ">
+        <img src="assets/logo.png" alt="Elona" class="h-11 w-auto object-contain" />
+      </a>
+      <nav class="hidden lg:flex items-center gap-4 xl:gap-7 text-sm font-medium text-slate-600 whitespace-nowrap" aria-label="Điều hướng chính">
+        <div class="nav-drop">
+          <button class="flex items-center gap-1 hover:text-brand" aria-haspopup="true">Đào tạo Ngôn ngữ
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+          </button>
+          <div class="nav-drop-panel absolute left-1/2 -translate-x-1/2 top-full pt-3 w-72">
+            <div class="rounded-2xl bg-white shadow-lift border border-slate-100 p-2">
+              <a href="tieng-anh.html" class="flex items-center gap-3 rounded-xl px-3 py-2.5 hover:bg-ice/60 transition">
+                <span class="font-label h-8 w-11 shrink-0 rounded-lg bg-brand-50 text-brand grid place-items-center text-[10px] font-bold">EN</span>
+                <span class="text-sm font-semibold text-navy">Phân ban Tiếng Anh</span>
+              </a><a href="tieng-han.html" class="flex items-center gap-3 rounded-xl px-3 py-2.5 hover:bg-ice/60 transition">
+                <span class="font-label h-8 w-11 shrink-0 rounded-lg bg-teal-50 text-teal grid place-items-center text-[10px] font-bold">KR</span>
+                <span class="text-sm font-semibold text-navy">Phân ban Tiếng Hàn</span>
+              </a><a href="tieng-trung.html" class="flex items-center gap-3 rounded-xl px-3 py-2.5 hover:bg-ice/60 transition">
+                <span class="font-label h-8 w-11 shrink-0 rounded-lg bg-rose-50 text-rose-600 grid place-items-center text-[10px] font-bold">CN</span>
+                <span class="text-sm font-semibold text-navy">Phân ban Tiếng Trung</span>
+              </a><a href="tieng-viet.html" class="flex items-center gap-3 rounded-xl px-3 py-2.5 hover:bg-ice/60 transition">
+                <span class="font-label h-8 w-11 shrink-0 rounded-lg bg-gold-50 text-amber-700 grid place-items-center text-[10px] font-bold">VN</span>
+                <span class="text-sm font-semibold text-navy">Phân ban Tiếng Việt</span>
+              </a>
+              <a href="index.html#lo-trinh" class="mt-1 block rounded-xl border-t border-slate-100 px-3 pt-3 pb-2 text-xs font-semibold text-brand hover:underline">Lộ trình học chung →</a>
+            </div>
+          </div>
+        </div>
+        <a href="tsc-high-school.html" class="hover:text-brand">THPT Canada</a>
+        <a href="ho-so-visa.html" class="hover:text-brand">Visa du học</a>
+        <a href="bai-test.html" class="hover:text-brand">Bài test</a>
+        <a href="kien-thuc-hoc-vien.html" class="hover:text-brand text-brand">Kiến thức</a>
+        <a href="ve-elona.html" class="hover:text-brand">Về Elona</a>
+        <a href="ve-elona.html#hoi-dap" class="hidden xl:inline hover:text-brand">Hỏi đáp</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <div class="nav-drop hidden sm:block">
+          <button type="button" class="font-label flex items-center gap-1.5 h-10 rounded-full border border-slate-200 px-3 text-xs font-bold text-slate-600 hover:border-brand hover:text-brand transition" aria-haspopup="true" aria-label="Ngôn ngữ / Language / 언어">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0 0c2.5 0 4.5-4.03 4.5-9S14.5 3 12 3 7.5 7.03 7.5 12s2 9 4.5 9ZM3.5 9h17m-17 6h17"/></svg>VI
+          </button>
+          <div class="nav-drop-panel absolute right-0 top-full pt-2 w-44">
+            <div class="rounded-2xl bg-white shadow-lift border border-slate-100 p-1.5"><a href="kien-thuc-hoc-vien.html" lang="vi" hreflang="vi" class="flex items-center justify-between rounded-xl px-3 py-2 text-sm hover:bg-ice/60 font-semibold text-brand bg-ice/50" aria-current="true">Tiếng Việt<span class="font-label text-[10px] font-bold text-slate-400">VI</span></a><a href="en/index.html" lang="en" hreflang="en" class="flex items-center justify-between rounded-xl px-3 py-2 text-sm hover:bg-ice/60 text-navy">English<span class="font-label text-[10px] font-bold text-slate-400">EN</span></a><a href="ko/index.html" lang="ko" hreflang="ko" class="flex items-center justify-between rounded-xl px-3 py-2 text-sm hover:bg-ice/60 text-navy">한국어<span class="font-label text-[10px] font-bold text-slate-400">KO</span></a><a href="zh/index.html" lang="zh-Hans" hreflang="zh-Hans" class="flex items-center justify-between rounded-xl px-3 py-2 text-sm hover:bg-ice/60 text-navy">简体中文<span class="font-label text-[10px] font-bold text-slate-400">ZH</span></a></div>
+          </div>
+        </div>
+        <a href="#dang-ky" class="inline-flex items-center rounded-full bg-navy text-white text-sm font-semibold px-5 py-2.5 hover:bg-navy-700 transition whitespace-nowrap">Đăng ký tư vấn</a>
+        <button id="menu-btn" class="lg:hidden h-10 w-10 grid place-items-center rounded-full border border-slate-200" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-100 bg-white px-5 py-4 text-sm font-medium text-slate-700">
+      <div class="grid grid-cols-2 gap-2 pb-3 mb-2 border-b border-slate-100"><a href="kien-thuc-hoc-vien.html" lang="vi" hreflang="vi" class="font-label rounded-lg border px-3 py-2 text-center text-xs font-bold border-navy bg-navy text-white">VI · Tiếng Việt</a><a href="en/index.html" lang="en" hreflang="en" class="font-label rounded-lg border px-3 py-2 text-center text-xs font-bold border-slate-200 text-slate-600">EN · English</a><a href="ko/index.html" lang="ko" hreflang="ko" class="font-label rounded-lg border px-3 py-2 text-center text-xs font-bold border-slate-200 text-slate-600">KO · 한국어</a><a href="zh/index.html" lang="zh-Hans" hreflang="zh-Hans" class="font-label rounded-lg border px-3 py-2 text-center text-xs font-bold border-slate-200 text-slate-600">ZH · 简体中文</a></div>
+      <p class="font-label px-3 pb-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Đào tạo Ngôn ngữ</p>
+      <a href="tieng-anh.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">Phân ban Tiếng Anh</a><a href="tieng-han.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">Phân ban Tiếng Hàn</a><a href="tieng-trung.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">Phân ban Tiếng Trung</a><a href="tieng-viet.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">Phân ban Tiếng Việt</a>
+      <p class="font-label mt-3 px-3 pb-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Du học & Liên kết</p>
+      <a href="tsc-high-school.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">THPT Canada – TSC High School (OSSD)</a><a href="ho-so-visa.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">Tư vấn & Làm hồ sơ Visa Du học</a>
+      <div class="my-2 border-t border-slate-100"></div>
+      <a href="bai-test.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">Bài test & khảo sát định hướng</a>
+      <a href="kien-thuc-hoc-vien.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60 text-brand font-semibold">Kiến thức học viên</a>
+      <a href="khu-vuc-hoc-vien.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">Khu vực học viên</a>
+      <a href="ve-elona.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">Về Elona</a>
+      <a href="index.html#lo-trinh" class="block rounded-lg px-3 py-2 hover:bg-ice/60">Lộ trình</a>
+      <a href="ve-elona.html#hoi-dap" class="block rounded-lg px-3 py-2 hover:bg-ice/60">Hỏi đáp</a>
+    </div>
+  </header>
+
+  <main id="kt-app">
+    <!-- ===================== HERO ===================== -->
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-br from-ice via-white to-brand-50"></div>
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 pt-10 pb-12 lg:pt-14 lg:pb-16">
+        <nav class="font-label text-xs text-slate-500" aria-label="Breadcrumb"><a href="index.html" class="hover:text-brand">Trang chủ</a><span class="mx-2">/</span><span class="text-navy font-semibold">Kiến thức học viên</span></nav>
+        <p class="mt-8 font-label text-xs font-semibold uppercase tracking-[.14em] text-teal">Thư viện học tập Elona</p>
+        <h1 class="mt-3 text-[2rem] sm:text-5xl font-extrabold leading-[1.15] tracking-tight text-balance">Kiến thức học viên</h1>
+        <p class="mt-5 max-w-2xl text-base sm:text-lg text-slate-600 leading-relaxed">Từ vựng, mẫu câu, mẹo luyện chứng chỉ và mini-quiz miễn phí cho 4 ngôn ngữ. Học viên đã đăng ký xem thêm bài giảng, tài liệu, bài tập và tiến độ của khóa mình học.</p>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="#mien-phi" class="inline-flex items-center gap-2 rounded-full bg-navy text-white font-semibold px-6 py-3 shadow-lift hover:bg-navy-700 transition">Học thử miễn phí <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          <a href="#hoc-vien" class="inline-flex items-center rounded-full bg-white border border-slate-200 font-semibold px-6 py-3 hover:border-brand hover:text-brand transition">Khu học viên</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== THANH LỌC & TÀI KHOẢN MẪU ===================== -->
+    <div class="kt-toolbar relative lg:sticky lg:top-16 z-40 bg-white/95 backdrop-blur border-y border-slate-100">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 py-3 flex flex-wrap items-center gap-x-6 gap-y-3">
+        <div class="flex items-center gap-2 min-w-0 max-w-full overflow-x-auto kt-scroll" role="group" aria-label="Lọc theo ngôn ngữ"><button type="button" class="kt-chip" data-lang="all" aria-pressed="true">Tất cả</button><button type="button" class="kt-chip" data-lang="English" aria-pressed="false">Tiếng Anh</button><button type="button" class="kt-chip" data-lang="Korean" aria-pressed="false">Tiếng Hàn</button><button type="button" class="kt-chip" data-lang="Chinese" aria-pressed="false">Tiếng Trung</button><button type="button" class="kt-chip" data-lang="Vietnamese" aria-pressed="false">Tiếng Việt</button></div>
+        <div class="flex flex-wrap items-center gap-2">
+          <label for="kt-student" class="font-label text-[11px] font-semibold uppercase tracking-wider text-slate-500">Xem với vai trò</label>
+          <select id="kt-student" class="kt-select"><option value="">Khách – chưa đăng nhập</option><option value="STU-0001">STU-0001 · Nguyễn Minh Anh</option><option value="STU-0002">STU-0002 · Trần Hoàng Nam</option><option value="STU-0003">STU-0003 · Lê Thu Thảo</option><option value="STU-0004">STU-0004 · Phạm Đức Duy</option><option value="STU-0005">STU-0005 · Vũ Khánh Linh</option><option value="STU-0006">STU-0006 · Đặng Quốc Bảo</option><option value="STU-0007">STU-0007 · Bùi Phương Uyên</option><option value="STU-0008">STU-0008 · Ngô Gia Huy (tạm ngưng)</option></select>
+          <div class="flex gap-1.5" role="group" aria-label="Chọn nhanh tài khoản mẫu"><button type="button" class="kt-quick" data-student="" aria-pressed="true">Khách</button><button type="button" class="kt-quick" data-student="STU-0001" aria-pressed="false">STU-0001</button><button type="button" class="kt-quick" data-student="STU-0002" aria-pressed="false">STU-0002</button><button type="button" class="kt-quick" data-student="STU-0005" aria-pressed="false">STU-0005</button></div>
+        </div>
+      </div>
+      <p class="kt-demo max-w-7xl mx-auto px-5 lg:px-8 pb-2 text-xs text-amber-800"><svg class="h-3.5 w-3.5 inline -mt-0.5 mr-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.04-.02a.75.75 0 0 1 1.06.85l-.7 2.84a.75.75 0 0 0 1.06.85l.04-.02M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.01v.01H12V8.25Z"/></svg>Bản mô phỏng: chọn tài khoản học viên mẫu để thử trạng thái mở khóa. Chưa có đăng nhập thật.</p>
+    </div>
+    <p id="kt-live" class="sr-only" aria-live="polite"></p>
+
+    <!-- ===================== KHU VỰC 1 – MIỄN PHÍ ===================== -->
+    <section id="mien-phi" class="py-16 lg:py-20 scroll-mt-40">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div class="max-w-2xl">
+            <span class="kt-badge kt-badge--free">Miễn phí · Không cần đăng ký</span>
+            <h2 class="mt-3 text-3xl lg:text-4xl font-extrabold tracking-tight">Học thử miễn phí</h2>
+            <p class="mt-3 text-slate-600 leading-relaxed">Chọn ngôn ngữ, xem từ vựng, mẫu câu, mẹo luyện thi và làm mini-quiz 3 câu.</p>
+          </div>
+          <a href="bai-test.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline">Làm bài test trình độ đầy đủ <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        </div>
+        <div id="kt-free" class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6"></div>
+        <noscript><p class="mt-6 text-sm text-slate-600">Vui lòng bật JavaScript để xem nội dung học thử.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ===================== KHU VỰC 2 – HỌC VIÊN ===================== -->
+    <section id="hoc-vien" class="py-16 lg:py-20 bg-slate-50/70 scroll-mt-40">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="max-w-2xl">
+          <span class="kt-badge kt-badge--member"><svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.15 12 6l7.74 4.15L12 14.3 4.26 10.15Zm3.24 1.74v4.36c0 .8 2 2.25 4.5 2.25s4.5-1.45 4.5-2.25v-4.36"/></svg> Dành cho học viên đã đăng ký</span>
+          <h2 class="mt-3 text-3xl lg:text-4xl font-extrabold tracking-tight">Khu học tập của học viên</h2>
+          <p class="mt-3 text-slate-600 leading-relaxed">Bài giảng chi tiết, tài liệu, bài tập và tiến độ chỉ mở với khóa học đã được kích hoạt cho tài khoản của bạn.</p>
+        </div>
+        <div id="kt-hub" class="mt-10"></div>
+      </div>
+    </section>
+
+    <section id="dang-ky" class="py-20 lg:py-28">
+      <div class="max-w-6xl mx-auto px-5 lg:px-8">
+        <div class="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-navy via-navy-700 to-brand p-7 sm:p-12 lg:p-14 shadow-lift grid lg:grid-cols-2 gap-10 lg:gap-14 items-start">
+          <div class="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-teal/40 blur-3xl"></div>
+          <div class="relative text-white lg:pt-4">
+            <span class="font-label inline-block rounded-full bg-gold/15 text-gold text-xs font-semibold uppercase tracking-wider px-3 py-1">Đăng ký khóa học</span>
+            <h2 class="mt-5 text-2xl sm:text-3xl lg:text-[2.1rem] font-extrabold leading-tight">Đăng ký khóa học hoặc kích hoạt / gia hạn</h2>
+            <p class="mt-4 text-slate-200 leading-relaxed">Để lại thông tin và ghi rõ khóa học bạn muốn đăng ký, kích hoạt lại hoặc gia hạn. Elona sẽ liên hệ xác nhận lịch học, học phí và các bước tiếp theo.</p>
+            <ul class="mt-6 space-y-3 text-sm"><li class="flex items-center gap-3"><span class="h-6 w-6 shrink-0 rounded-full bg-teal grid place-items-center"><svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7"/></svg></span>Kiểm tra trình độ để chọn đúng cấp độ</li><li class="flex items-center gap-3"><span class="h-6 w-6 shrink-0 rounded-full bg-teal grid place-items-center"><svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7"/></svg></span>Xác nhận học phí và thời hạn truy cập trước khi mở khóa</li><li class="flex items-center gap-3"><span class="h-6 w-6 shrink-0 rounded-full bg-teal grid place-items-center"><svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7"/></svg></span>Hỗ trợ kích hoạt lại khóa đang bảo lưu hoặc hết hạn</li></ul>
+          </div>
+          <form class="lead-form relative bg-white rounded-3xl p-6 sm:p-8 shadow-lift space-y-4" novalidate>
+            <div>
+              <label for="name" class="block text-sm font-semibold mb-1.5">Họ và tên <span class="text-red-500">*</span></label>
+              <input id="name" name="name" required type="text" autocomplete="name" placeholder="VD: Nguyễn Văn An" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 outline-none focus:border-brand focus:bg-white focus:ring-4 focus:ring-brand/10 transition" />
+            </div><div>
+              <label for="phone" class="block text-sm font-semibold mb-1.5">Số điện thoại / Zalo <span class="text-red-500">*</span></label>
+              <input id="phone" name="phone" required type="tel" autocomplete="tel" placeholder="VD: 0901 234 567" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 outline-none focus:border-brand focus:bg-white focus:ring-4 focus:ring-brand/10 transition" />
+            </div><div>
+              <label for="email" class="block text-sm font-semibold mb-1.5">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="email@example.com" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 outline-none focus:border-brand focus:bg-white focus:ring-4 focus:ring-brand/10 transition" />
+            </div>
+            <div>
+              <label for="program" class="block text-sm font-semibold mb-1.5">Chương trình quan tâm</label>
+              <select id="program" name="program" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 outline-none focus:border-brand focus:bg-white focus:ring-4 focus:ring-brand/10 transition"><option>Tiếng Anh</option><option>Tiếng Hàn</option><option>Tiếng Trung</option><option>Tiếng Việt</option><option>THPT Canada – TSC High School (OSSD)</option><option>Tư vấn & Làm hồ sơ Visa Du học</option><option selected>Tư vấn tổng hợp</option></select>
+            </div>
+            <button type="submit" class="w-full rounded-xl bg-gold text-navy font-bold py-3.5 hover:brightness-105 active:scale-[.99] transition">Gửi đăng ký</button>
+            <p class="form-msg hidden text-center text-sm font-medium"></p>
+            <p class="text-center text-xs text-slate-500 leading-relaxed">Elona cam kết bảo mật thông tin cá nhân và chỉ liên hệ tư vấn đúng nhu cầu học tập trong khung giờ hành chính.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER (dùng chung) ===================== -->
+  <footer class="bg-navy-900 text-slate-400">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 py-14 grid gap-10 md:grid-cols-3 lg:grid-cols-5">
+      <div>
+        <a href="index.html" class="inline-block rounded-xl bg-white px-3 py-2"><img src="assets/logo.png" alt="Elona" class="h-10 w-auto" /></a>
+        <p class="mt-4 text-sm leading-relaxed max-w-xs">Hệ thống đào tạo ngoại ngữ & liên kết học thuật Elona — lộ trình chuẩn hóa, chuẩn đầu ra rõ ràng.</p>
+      </div>
+      <div>
+        <p class="font-label text-xs font-semibold uppercase tracking-wider text-white">Đào tạo Ngôn ngữ</p>
+        <ul class="mt-4 space-y-2.5 text-sm"><li><a href="tieng-anh.html" class="hover:text-white">Phân ban Tiếng Anh</a></li><li><a href="tieng-han.html" class="hover:text-white">Phân ban Tiếng Hàn</a></li><li><a href="tieng-trung.html" class="hover:text-white">Phân ban Tiếng Trung</a></li><li><a href="tieng-viet.html" class="hover:text-white">Phân ban Tiếng Việt</a></li></ul>
+      </div>
+      <div>
+        <p class="font-label text-xs font-semibold uppercase tracking-wider text-white">Du học & Liên kết</p>
+        <ul class="mt-4 space-y-2.5 text-sm"><li><a href="tsc-high-school.html" class="hover:text-white">THPT Canada – TSC High School (OSSD)</a></li><li><a href="ho-so-visa.html" class="hover:text-white">Tư vấn & Làm hồ sơ Visa Du học</a></li></ul>
+      </div>
+      <div>
+        <p class="font-label text-xs font-semibold uppercase tracking-wider text-white">Thông tin</p>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href="index.html" class="hover:text-white">Trang chủ</a></li><li><a href="ve-elona.html" class="hover:text-white">Về Elona</a></li><li><a href="bai-test.html" class="hover:text-white">Bài test & khảo sát</a></li><li><a href="kien-thuc-hoc-vien.html" class="hover:text-white">Kiến thức học viên</a></li><li><a href="khu-vuc-hoc-vien.html" class="hover:text-white">Khu vực học viên</a></li><li><a href="index.html#lo-trinh" class="hover:text-white">Lộ trình học</a></li><li><a href="ve-elona.html#hoi-dap" class="hover:text-white">Câu hỏi thường gặp</a></li><li><a href="index.html#dang-ky" class="hover:text-white">Đăng ký tư vấn</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-label text-xs font-semibold uppercase tracking-wider text-white">Liên hệ</p>
+        <ul class="mt-4 space-y-3 text-sm"><li data-contact-row="address"><span class="block text-xs text-slate-500">Địa chỉ</span><span data-contact="address"><a href="https://www.google.com/maps/search/?api=1&amp;query=Nh%C3%A0%20s%E1%BB%91%20236%2C%20%C4%90%C6%B0%E1%BB%9Dng%20Ho%C3%A0ng%20C%C3%B4ng%20Ch%E1%BA%A5t%2C%20Ph%C6%B0%E1%BB%9Dng%20Ph%C3%BA%20Di%E1%BB%85n%2C%20H%C3%A0%20N%E1%BB%99i" target="_blank" rel="noopener" class="hover:text-white break-words">Nhà số 236, Đường Hoàng Công Chất, Phường Phú Diễn, Hà Nội</a></span></li><li data-contact-row="hotline"><span class="block text-xs text-slate-500">Hotline</span><span data-contact="hotline"><a href="tel:0353064297" class="hover:text-white break-words">0353 064 297</a></span></li><li data-contact-row="zalo"><span class="block text-xs text-slate-500">Zalo</span><span data-contact="zalo"><a href="https://zalo.me/0353064297" target="_blank" rel="noopener" class="hover:text-white break-words">0353 064 297</a></span></li><li data-contact-row="email"><span class="block text-xs text-slate-500">Email</span><span data-contact="email"><a href="mailto:elonalanguage@gmail.com" class="hover:text-white break-words">elonalanguage@gmail.com</a></span></li><li data-contact-row="hours"><span class="block text-xs text-slate-500">Giờ làm việc</span><span data-contact="hours">Thứ 2 – Thứ 6: 9:00 – 21:00 · Thứ 7: 9:00 – 17:00</span></li></ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 py-5 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 text-xs">
+        <p>© 2026 Elona. Hệ thống đào tạo ngoại ngữ & liên kết học thuật.</p>
+        <a href="chinh-sach-bao-mat.html" class="hover:text-white underline-offset-2 hover:underline">Chính sách bảo mật</a>
+      </div>
+      
+    </div>
+    <!-- PLACEHOLDER – chờ thông tin thực tế: _tools/gen_pages.py › SITE: legal_name, business_reg, study_modes, key_markets, partner_note -->
+  </footer>
+
+  <script src="assets/elona-leads.js"></script>
+  <script src="assets/elona.js"></script>
+  <script src="assets/kien-thuc/kt-data.js"></script>
+  <script src="assets/kien-thuc/kt-free.js"></script>
+  <script src="assets/kien-thuc/kt-access.js"></script>
+  <script src="assets/kien-thuc/kt-app.js"></script>
+</body>
+</html>

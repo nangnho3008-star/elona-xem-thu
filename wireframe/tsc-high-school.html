@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi" data-wireframe class="wf-on">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Prototype · THPT Canada – TSC High School – Elona</title>
+  <meta name="description" content="Wireframe/prototype trang THPT Canada – TSC High School" />
+  <link rel="icon" href="../assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Inter:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../assets/elona-config.js"></script>
+  <link rel="stylesheet" href="../assets/elona-ds.css" />
+  <meta name="robots" content="noindex, nofollow" data-seo />
+</head>
+<body class="e-body">
+
+<header class="e-nav">
+  <div class="e-nav__bar">
+    <a class="e-nav__logo" href="trang-chu.html" aria-label="Elona – Trang chủ" data-wf-tag="Logo"><img src="../assets/logo.png" alt="Elona" width="60" height="46" /></a>
+    <ul class="e-nav__menu" aria-label="Menu chính" data-wf-tag="Menu desktop">
+      <li><button type="button" class="e-nav__link e-nav__drop" aria-expanded="false" aria-controls="t-drop">Đào tạo Ngôn ngữ<svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg></button>
+        <div class="e-nav__panel-drop" id="t-drop"><a href="../tieng-anh.html"><span class="e-code e-acc--en">EN</span>Phân ban Tiếng Anh</a><a href="../tieng-han.html"><span class="e-code e-acc--kr">KR</span>Phân ban Tiếng Hàn</a><a href="../tieng-trung.html"><span class="e-code e-acc--cn">CN</span>Phân ban Tiếng Trung</a><a href="../tieng-viet.html"><span class="e-code e-acc--vn">VN</span>Phân ban Tiếng Việt</a><a href="trang-chu.html#lo-trinh" class="e-link" style="margin-top:4px;border-top:1px solid #EDF1F7;border-radius:0 0 10px 10px;padding-top:12px">Lộ trình học chung</a></div></li>
+      <li><a class="e-nav__link" href="tsc-high-school.html" aria-current="page">THPT Canada</a></li>
+      <li><a class="e-nav__link" href="../ho-so-visa.html">Visa du học</a></li>
+      <li><a class="e-nav__link" href="../bai-test.html">Bài test</a></li>
+      <li><a class="e-nav__link" href="../ve-elona.html">Về Elona</a></li>
+      <li><a class="e-nav__link" href="../ve-elona.html#hoi-dap">Hỏi đáp</a></li>
+    </ul>
+    <div class="e-nav__actions">
+      <nav class="e-lang" aria-label="Chọn ngôn ngữ / Language / 언어" data-wf-tag="VI | EN | KR"><a href="tsc-high-school.html" hreflang="vi" lang="vi" title="Tiếng Việt" aria-current="true">VI</a><a href="../en/tsc-high-school.html" hreflang="en" lang="en" title="English" aria-current="false">EN</a><a href="../ko/family-programs.html#tsc" hreflang="ko" lang="ko" title="한국어" aria-current="false">KR</a></nav>
+      <a class="e-btn e-btn--primary e-btn--sm e-nav__cta" href="#dang-ky" data-wf-tag="CTA header">Đăng ký tư vấn</a>
+      <button type="button" class="e-nav__burger" aria-expanded="false" aria-controls="t-mobile"
+        aria-label="Mở menu" data-label-open="Mở menu" data-label-close="Đóng menu" data-wf-tag="Menu mobile"><svg class="i-open" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
+  <div class="e-nav__mobile" id="t-mobile" hidden>
+    <div class="e-nav__mobile-inner">
+      <div><p class="e-nav__group-title">Ngôn ngữ · Language · 언어</p><nav class="e-lang e-lang--block" aria-label="Chọn ngôn ngữ / Language / 언어"><a href="tsc-high-school.html" hreflang="vi" lang="vi" title="Tiếng Việt" aria-current="true">VI<span>Tiếng Việt</span></a><a href="../en/tsc-high-school.html" hreflang="en" lang="en" title="English" aria-current="false">EN<span>English</span></a><a href="../ko/family-programs.html#tsc" hreflang="ko" lang="ko" title="한국어" aria-current="false">KR<span>한국어</span></a></nav></div>
+      <div><p class="e-nav__group-title">Đào tạo Ngôn ngữ</p><ul class="e-nav__mlist"><li><a href="../tieng-anh.html"><span class="e-code e-acc--en">EN</span>Phân ban Tiếng Anh</a></li><li><a href="../tieng-han.html"><span class="e-code e-acc--kr">KR</span>Phân ban Tiếng Hàn</a></li><li><a href="../tieng-trung.html"><span class="e-code e-acc--cn">CN</span>Phân ban Tiếng Trung</a></li><li><a href="../tieng-viet.html"><span class="e-code e-acc--vn">VN</span>Phân ban Tiếng Việt</a></li></ul></div>
+      <div><p class="e-nav__group-title">Du học &amp; Liên kết học thuật</p><ul class="e-nav__mlist"><li><a href="tsc-high-school.html" aria-current="page">THPT Canada – TSC High School (OSSD)</a></li><li><a href="../ho-so-visa.html">Tư vấn & Làm hồ sơ Visa Du học</a></li></ul></div>
+      <div><p class="e-nav__group-title">Thông tin</p><ul class="e-nav__mlist"><li><a href="../bai-test.html">Bài test &amp; khảo sát định hướng</a></li><li><a href="../ve-elona.html">Về Elona</a></li><li><a href="../ve-elona.html#hoi-dap">Hỏi đáp</a></li></ul></div>
+      <a class="e-btn e-btn--primary e-btn--block" href="#dang-ky">Đăng ký tư vấn 1:1</a>
+    </div>
+  </div>
+</header><main>
+<section id="hero" class="e-section e-dark" style="padding-block:clamp(40px,6vw,96px)" data-wf="S1 · Hero">
+  <div class="e-container grid items-center gap-12 lg:grid-cols-[1.1fr_.9fr]">
+    <div>
+      <ol class="e-crumb" aria-label="Breadcrumb"><li><a href="trang-chu.html">Trang chủ</a></li><li><a href="trang-chu.html#mang-cot-loi">Du học &amp; Liên kết</a></li><li aria-current="page">THPT Canada – TSC High School (OSSD)</li></ol>
+      <p class="e-eyebrow">THPT Canada • TSC High School</p>
+      <h1 class="t-h1">THPT Canada – TSC High School: <span class="t-hl">học trực tuyến có định hướng</span> ngay tại Việt Nam</h1>
+      <p class="t-sub t-measure mt-6">Học sinh theo học chương trình trung học phổ thông Canada theo hình thức trực tuyến, hướng tới bằng tốt nghiệp OSSD — với Elona đồng hành tư vấn lộ trình, điều phối học tập và hỗ trợ học thuật trong suốt quá trình.</p>
+      <div class="e-btn-row mt-8">
+        <a class="e-btn e-btn--gold e-btn--lg" href="#dang-ky" data-wf-tag="CTA chính">Đặt lịch tư vấn THPT Canada<svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <a class="e-btn e-btn--outline-light e-btn--lg" href="#lo-trinh" data-wf-tag="CTA phụ">Xem lộ trình theo giai đoạn</a>
+      </div>
+      <p class="mt-5"><a class="e-link" href="../bai-test.html#khao-sat">Làm khảo sát định hướng 8 câu trước buổi tư vấn</a></p>
+    </div>
+    <div class="grid gap-4">
+      <div class="e-form-card" style="padding:24px 26px;border-radius:24px">
+        <p class="t-label" style="color:var(--e-teal-700)">Tổng quan chương trình</p>
+        <dl class="mt-3"><div class="flex justify-between gap-4 py-3" style="border-top:1px solid #EDF1F7"><dt class="t-caption">Chương trình</dt><dd class="t-body-sm" style="font-weight:600;color:var(--e-navy);text-align:right">THPT Canada – TSC High School</dd></div><div class="flex justify-between gap-4 py-3" style="border-top:1px solid #EDF1F7"><dt class="t-caption">Hình thức</dt><dd class="t-body-sm" style="font-weight:600;color:var(--e-navy);text-align:right">Học trực tuyến có định hướng</dd></div><div class="flex justify-between gap-4 py-3" style="border-top:1px solid #EDF1F7"><dt class="t-caption">Văn bằng hướng tới</dt><dd class="t-body-sm" style="font-weight:600;color:var(--e-navy);text-align:right">OSSD – bằng THPT bang Ontario</dd></div><div class="flex justify-between gap-4 py-3" style="border-top:1px solid #EDF1F7"><dt class="t-caption">Đồng hành tại Việt Nam</dt><dd class="t-body-sm" style="font-weight:600;color:var(--e-navy);text-align:right">Elona</dd></div></dl>
+      </div>
+      <div class="e-ph e-ph--dark" style="aspect-ratio:16/9"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v14H4zM4 15l4-4 4 4 3-3 5 5M15.5 9.5h.01"/></svg><div><b>Ảnh / video giới thiệu – chờ bổ sung</b>Học sinh học trực tuyến hoặc buổi tư vấn tại Elona (16:9)</div></div>
+    </div>
+  </div>
+</section>
+<section id="co-che" class="e-section" data-wf="S2 · Cơ chế học trực tuyến có định hướng">
+  <div class="e-container">
+    <div class="e-head"><p class="e-eyebrow">Cơ chế học tập</p><h2 class="t-h2">Học trực tuyến có định hướng — không phải tự học một mình</h2><p class="t-sub t-measure">Chương trình học do TSC High School tổ chức trực tuyến; Elona bổ sung phần định hướng, điều phối và theo dõi để học sinh học đều đặn, đúng kế hoạch.</p></div>
+    <div class="grid gap-6 md:grid-cols-3"><article class="e-card e-acc--en"><div class="e-card__top"><span class=e-code>01</span></div><h3 class="e-card__title">Học trực tuyến theo chương trình chính khóa</h3><p class="e-card__desc">Học sinh theo học các môn bậc THPT của Canada trên nền tảng trực tuyến của TSC High School; bài giảng, bài tập và đánh giá thực hiện theo quy chế của chương trình.</p></article><article class="e-card e-acc--en"><div class="e-card__top"><span class=e-code>02</span></div><h3 class="e-card__title">Có định hướng &amp; điều phối</h3><p class="e-card__desc">Elona cùng học sinh và phụ huynh lập kế hoạch môn học, lịch học hằng tuần và mốc hoàn thành — để việc học trực tuyến có nhịp độ rõ ràng, không rời rạc.</p></article><article class="e-card e-acc--en"><div class="e-card__top"><span class=e-code>03</span></div><h3 class="e-card__title">Theo dõi &amp; điều chỉnh kịp thời</h3><p class="e-card__desc">Tiến độ bài vở và kết quả từng môn được theo dõi định kỳ; khi học sinh gặp khó khăn, kế hoạch học và nội dung bổ trợ được điều chỉnh phù hợp.</p></article></div>
+  </div>
+</section>
+<section id="ossd" class="e-section e-section--surface" data-wf="S3 · Giá trị bằng OSSD &amp; yêu cầu chung">
+  <div class="e-container">
+    <div class="e-head"><p class="e-eyebrow">Giá trị bằng OSSD</p><h2 class="t-h2">Bằng tốt nghiệp THPT Ontario — nền tảng cho bước chuyển tiếp</h2></div>
+    <div class="grid gap-8 lg:grid-cols-[1.1fr_.9fr] items-start">
+      <div class="grid gap-7"><div class="flex gap-4"><span class="e-trust__icon" style="flex:none"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM8.5 13.5 7 21l5-3 5 3-1.5-7.5"/></svg></span><div><h3 class="t-h3">Văn bằng THPT của hệ thống giáo dục Canada</h3><p class="t-body-sm mt-1.5">OSSD (Ontario Secondary School Diploma) là bằng tốt nghiệp trung học phổ thông theo chương trình của tỉnh bang Ontario, Canada.</p></div></div><div class="flex gap-4"><span class="e-trust__icon" style="flex:none"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.15 12 6l7.74 4.15L12 14.3 4.26 10.15Zm3.24 1.74v4.36c0 .8 2 2.25 4.5 2.25s4.5-1.45 4.5-2.25v-4.36"/></svg></span><div><h3 class="t-h3">Cơ sở cho hồ sơ xét tuyển đại học, cao đẳng</h3><p class="t-body-sm mt-1.5">Được sử dụng trong hồ sơ xét tuyển tại nhiều trường đại học, cao đẳng ở Canada và các quốc gia khác; điều kiện cụ thể tùy theo từng trường và ngành học.</p></div></div><div class="flex gap-4"><span class="e-trust__icon" style="flex:none"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m10.5 21 5.25-11.25L21 21m-9-3h7.5M3 5.62a48.47 48.47 0 0 1 6-.37m0 0c1.12 0 2.23.04 3.33.11M9 5.25V3m3.33 2.36C11.17 10.68 7.66 15.13 3 17.47m6.82-4.29a18.1 18.1 0 0 1-3.82-5.89"/></svg></span><div><h3 class="t-h3">Môi trường học thuật bằng tiếng Anh</h3><p class="t-body-sm mt-1.5">Các môn học được giảng dạy và đánh giá bằng tiếng Anh, giúp học sinh làm quen sớm với phương pháp học tập và cách làm bài theo chuẩn quốc tế.</p></div></div></div>
+      <div class="e-form-card" style="box-shadow:var(--e-shadow-card)">
+        <span class="e-tag e-tag--navy">Điều kiện tốt nghiệp</span>
+        <h3 class="t-h3 mt-4">Yêu cầu chung của OSSD</h3>
+        <ul class="e-card__list mt-4"><li>Hoàn thành các tín chỉ bắt buộc và tự chọn theo quy định</li><li>Đáp ứng yêu cầu về năng lực đọc – viết (literacy requirement)</li><li>Hoàn thành số giờ hoạt động phục vụ cộng đồng theo quy định</li></ul>
+        <p class="t-caption mt-5">Yêu cầu tốt nghiệp theo quy định hiện hành của Bộ Giáo dục Ontario. Kế hoạch tín chỉ cụ thể của từng học sinh và điều kiện công nhận văn bằng tại từng trường / quốc gia sẽ được tư vấn chi tiết trong buổi trao đổi.</p>
+        <div class="mt-5"><div class="e-ph " style="padding:14px"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.04-.02a.75.75 0 0 1 1.06.85l-.7 2.84a.75.75 0 0 0 1.06.85l.04-.02M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.01v.01H12V8.25Z"/></svg><div><b>Chờ TSC High School xác nhận</b>Số tín chỉ chi tiết · học phí · lịch nhập học · hình thức thi</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="vai-tro" class="e-section e-section--ice" data-wf="S4 · Vai trò đồng hành của Elona">
+  <div class="e-container">
+    <div class="e-head"><p class="e-eyebrow">Vai trò đồng hành của Elona</p><h2 class="t-h2">Elona là cầu nối giữa học sinh, phụ huynh và chương trình</h2><p class="t-sub t-measure">Elona không thay thế vai trò giảng dạy và cấp bằng của chương trình, mà đồng hành để học sinh học đúng kế hoạch và phụ huynh nắm rõ tiến độ.</p></div>
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"><article class="e-card e-acc--kr"><div class="e-card__top"><span class=e-code>01</span></div><h3 class="e-card__title">Điều phối lộ trình linh hoạt</h3><p class="e-card__desc">Lập kế hoạch học tập khoa học, phù hợp nhịp sinh hoạt và mục tiêu học thuật của từng học sinh.</p></article><article class="e-card e-acc--kr"><div class="e-card__top"><span class=e-code>02</span></div><h3 class="e-card__title">Hỗ trợ học thuật song ngữ sát sao</h3><p class="e-card__desc">Theo dõi bài vở, giải đáp vướng mắc bằng tiếng Việt và tiếng Anh để học sinh tự tin theo kịp chương trình.</p></article><article class="e-card e-acc--kr"><div class="e-card__top"><span class=e-code>03</span></div><h3 class="e-card__title">Bổ trợ ngoại ngữ trực tiếp tại Elona</h3><p class="e-card__desc">Kết nối với phân ban Tiếng Anh của Elona khi học sinh cần củng cố nền tảng ngôn ngữ học thuật.</p></article><article class="e-card e-acc--kr"><div class="e-card__top"><span class=e-code>04</span></div><h3 class="e-card__title">Minh bạch &amp; báo cáo định kỳ</h3><p class="e-card__desc">Tư vấn rõ điều kiện tham gia, kế hoạch môn học; cập nhật tiến độ học tập định kỳ tới phụ huynh.</p></article></div>
+    <div class="e-alert e-alert--info mt-8" style="max-width:860px;margin-inline:auto"><span class="e-alert__icon" aria-hidden="true">i</span>
+      <div><p class="e-alert__title">Phân định vai trò rõ ràng</p><p>Giảng dạy, đánh giá, cấp tín chỉ và bằng OSSD thuộc TSC High School theo quy định của Ontario; Elona tư vấn, điều phối và theo dõi tiến độ. <a class="e-link" href="../ve-elona.html#hop-tac">Xem cam kết minh bạch</a></p></div></div>
+  </div>
+</section>
+<section id="lo-trinh" class="e-section" data-wf="S5 · Lộ trình theo giai đoạn">
+  <div class="e-container">
+    <div class="e-head"><p class="e-eyebrow">Lộ trình theo độ tuổi / giai đoạn</p><h2 class="t-h2">Bắt đầu đúng giai đoạn, đi đúng nhịp</h2><p class="t-sub t-measure">Giai đoạn bắt đầu được xác định sau khi đánh giá năng lực và kết quả học tập hiện tại của học sinh.</p></div>
+    <div class="grid gap-6 lg:grid-cols-3"><article class="e-card e-acc--en"><div class="e-card__top"><span class=e-code>01</span><span class="e-tag e-tag--outline">THCS · Giai đoạn chuẩn bị</span></div><h3 class="e-card__title">Chuẩn bị nền tảng</h3><p class="e-card__desc"><span class="t-label" style="color:var(--e-teal-700);display:block;margin-bottom:4px">Định hướng</span>Sẵn sàng về ngôn ngữ và kỹ năng học tập để bước vào chương trình THPT Canada.</p><ul class="e-card__list"><li>Củng cố tiếng Anh học thuật và kỹ năng tự học trực tuyến</li><li>Làm quen phương pháp học và cách làm bài theo chương trình Canada</li><li>Đánh giá mức độ sẵn sàng trước khi bắt đầu các môn bậc THPT</li></ul><div class="e-card__foot"><a class="e-card__extra e-link" style="font-size:.875rem" href="../tieng-anh.html">Phân ban Tiếng Anh</a></div></article><article class="e-card e-acc--kr"><div class="e-card__top"><span class=e-code>02</span><span class="e-tag e-tag--outline">Lớp 9–11 · Giai đoạn tích lũy</span></div><h3 class="e-card__title">Tích lũy tín chỉ đúng tiến độ</h3><p class="e-card__desc"><span class="t-label" style="color:var(--e-teal-700);display:block;margin-bottom:4px">Định hướng</span>Duy trì kết quả học tập ổn định và tích lũy tín chỉ theo đúng kế hoạch.</p><ul class="e-card__list"><li>Học các môn theo kế hoạch tín chỉ đã thống nhất với phụ huynh</li><li>Theo dõi tiến độ và kết quả từng môn, bổ trợ khi cần</li><li>Từng bước hoàn thành giờ hoạt động cộng đồng và yêu cầu đọc – viết</li></ul></article><article class="e-card e-acc--tsc"><div class="e-card__top"><span class=e-code>03</span><span class="e-tag e-tag--outline">Cuối cấp · Định hướng chuyển tiếp</span></div><h3 class="e-card__title">Hoàn thiện &amp; chuyển tiếp</h3><p class="e-card__desc"><span class="t-label" style="color:var(--e-teal-700);display:block;margin-bottom:4px">Định hướng</span>Hoàn tất yêu cầu tốt nghiệp OSSD và có kế hoạch chuyển tiếp rõ ràng.</p><ul class="e-card__list"><li>Hoàn thành các tín chỉ và yêu cầu tốt nghiệp còn lại</li><li>Lựa chọn môn học phù hợp với ngành dự kiến ở bậc đại học</li><li>Tư vấn chọn trường, chuẩn bị hồ sơ xét tuyển và thủ tục du học</li></ul><div class="e-card__foot"><a class="e-card__extra e-link" style="font-size:.875rem" href="../ho-so-visa.html">Tư vấn & Làm hồ sơ Visa Du học</a></div></article></div>
+  </div>
+</section>
+<section id="quy-trinh" class="e-section e-dark" data-wf="S6 · Quy trình 4 bước">
+  <div class="e-container">
+    <div class="e-head"><p class="e-eyebrow">Quy trình tham gia</p><h2 class="t-h2">Quy trình 4 bước rõ ràng</h2>
+      <p class="t-sub t-measure">Mỗi bước đều được trao đổi cụ thể với phụ huynh và học sinh trước khi chuyển sang bước tiếp theo.</p></div>
+    <div class="e-steps"><ol class="e-steps__list" aria-label="Quy trình tham gia 4 bước"><li class="e-step"><span class="e-step__num" aria-hidden="true">01</span><h3 class="e-step__title">Đánh giá năng lực</h3><p class="e-step__desc">Đánh giá năng lực tiếng Anh, kết quả học tập và nhu cầu hiện tại của học sinh.</p></li><li class="e-step"><span class="e-step__num" aria-hidden="true">02</span><h3 class="e-step__title">Thiết kế lộ trình</h3><p class="e-step__desc">Xác định giai đoạn bắt đầu, kế hoạch môn học và nội dung bổ trợ phù hợp.</p></li><li class="e-step"><span class="e-step__num" aria-hidden="true">03</span><h3 class="e-step__title">Hồ sơ &amp; đăng ký</h3><p class="e-step__desc">Hướng dẫn hoàn thiện hồ sơ và kết nối đăng ký chương trình THPT Canada – TSC High School.</p></li><li class="e-step"><span class="e-step__num" aria-hidden="true">04</span><h3 class="e-step__title">Đồng hành &amp; báo cáo</h3><p class="e-step__desc">Theo dõi tiến độ trong suốt quá trình học và báo cáo định kỳ tới phụ huynh.</p></li></ol></div>
+    <div class="mt-10 flex flex-wrap items-center justify-between gap-4" style="border-top:1px solid rgba(255,255,255,.12);padding-top:28px">
+      <p class="t-body"><b style="color:#fff">Định hướng du học sau tốt nghiệp?</b> Elona hỗ trợ tư vấn chọn trường, chuẩn bị hồ sơ và thủ tục thị thực.</p>
+      <a class="e-btn e-btn--outline-light" href="../ho-so-visa.html">Tư vấn & Làm hồ sơ Visa Du học</a>
+    </div>
+  </div>
+</section>
+<section id="dang-ky" class="e-section e-section--ice" data-wf="S7 · Form tư vấn">
+  <div class="e-container grid gap-12 lg:grid-cols-[.9fr_1.1fr] items-start">
+    <div>
+      <p class="e-eyebrow">Dành cho phụ huynh &amp; học sinh</p>
+      <h2 class="t-h2">Đặt lịch tư vấn THPT Canada – TSC High School (OSSD)</h2>
+      <p class="t-sub mt-4 t-measure">Để lại thông tin, đội ngũ Elona sẽ liên hệ để đánh giá nhu cầu học tập và trao đổi chi tiết về giai đoạn bắt đầu, kế hoạch môn học và nội dung bổ trợ phù hợp.</p>
+      <ul class="e-card__list mt-8"><li style="font-size:1rem">Đánh giá năng lực tiếng Anh &amp; kết quả học tập</li><li style="font-size:1rem">Tư vấn giai đoạn bắt đầu và kế hoạch tín chỉ</li><li style="font-size:1rem">Giải đáp về bằng OSSD và định hướng chuyển tiếp</li></ul>
+    </div>
+    <div class="e-form-card" data-wf-tag="Form tư vấn TSC"><form class="e-form" data-validate novalidate aria-label="Form đăng ký tư vấn" id="tsc-form">
+      <div class="e-alert" data-form-status role="status" aria-live="polite" hidden></div>
+      <div class="e-form__grid e-form__grid--2"><div class="e-field"><label class="e-label" for="tf-name">Họ tên phụ huynh / học sinh<span class="req" aria-hidden="true"> *</span></label><input class="e-input" id="tf-name" name="name" type="text" required autocomplete=name placeholder="Nguyễn Văn A" aria-describedby="tf-name-error" data-name="họ tên" /><p class="e-error" id="tf-name-error" hidden></p></div><div class="e-field"><label class="e-label" for="tf-phone">Số điện thoại / Zalo<span class="req" aria-hidden="true"> *</span></label><input class="e-input" id="tf-phone" name="phone" type="tel" required autocomplete=tel placeholder="09xx xxx xxx" aria-describedby="tf-phone-error" data-name="số điện thoại / Zalo" /><p class="e-error" id="tf-phone-error" hidden></p></div></div><div class="e-field"><label class="e-label" for="tf-email">Email <span class="opt">(không bắt buộc)</span></label><input class="e-input" id="tf-email" name="email" type="email" autocomplete=email placeholder="email@example.com" aria-describedby="tf-email-error" data-name="Email" /><p class="e-error" id="tf-email-error" hidden></p></div><div class="e-form__grid e-form__grid--2"><div class="e-field"><label class="e-label" for="tf-grade">Lớp / Độ tuổi hiện tại</label><select class="e-select" id="tf-grade" name="grade"><option>Chọn lớp hiện tại</option><option>THCS (lớp 6–8)</option><option>Lớp 9–10</option><option>Lớp 11–12</option><option>Khác</option></select></div><div class="e-field"><label class="e-label" for="tf-english">Trình độ tiếng Anh hiện tại</label><select class="e-select" id="tf-english" name="english"><option>Chọn mức tự đánh giá</option><option>Mới bắt đầu</option><option>Cơ bản</option><option>Trung cấp</option><option>Đã có chứng chỉ tham chiếu</option></select></div></div><div class="e-field"><label class="e-label" for="tf-program">Chương trình quan tâm</label><select class="e-select" id="tf-program" name="program"><option>Tiếng Anh</option><option>Tiếng Hàn</option><option>Tiếng Trung</option><option>Tiếng Việt</option><option selected>THPT Canada – TSC High School (OSSD)</option><option>Tư vấn & Làm hồ sơ Visa Du học</option><option>Tư vấn tổng hợp</option></select></div>
+      <button type="submit" class="e-btn e-btn--primary e-btn--lg e-btn--block">Đăng ký tư vấn THPT Canada<svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+      <p class="e-form__privacy"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3zM9 12l2 2 4-4"/></svg>Elona cam kết bảo mật thông tin cá nhân và chỉ liên hệ tư vấn đúng nhu cầu học tập trong khung giờ hành chính.</p><p class="t-caption">Bản prototype: nút gửi mô phỏng trạng thái “đang gửi → thành công”, chưa kết nối hệ thống tiếp nhận.</p>
+    </form></div>
+  </div>
+</section></main>
+<footer class="e-footer" data-wf="Footer · Liên hệ & pháp lý (chờ bổ sung)">
+  <div class="e-container" style="padding-block:56px 40px">
+    <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+      <div><a href="trang-chu.html" class="e-logo-plate" aria-label="Elona – Trang chủ"><img src="../assets/logo.png" alt="Elona" style="height:48px;width:auto" /></a>
+        <p class="mt-4" style="font-size:.875rem;line-height:1.7">Hệ thống đào tạo ngoại ngữ &amp; liên kết học thuật: 4 phân ban Anh – Hàn – Trung – Việt, THPT Canada – TSC High School và tư vấn hồ sơ du học.</p></div>
+      <div><p class="t-label" style="color:#fff">Đào tạo Ngôn ngữ</p><ul class="mt-4 grid gap-2.5"><li><a href="../tieng-anh.html">Phân ban Tiếng Anh</a></li><li><a href="../tieng-han.html">Phân ban Tiếng Hàn</a></li><li><a href="../tieng-trung.html">Phân ban Tiếng Trung</a></li><li><a href="../tieng-viet.html">Phân ban Tiếng Việt</a></li></ul></div>
+      <div><p class="t-label" style="color:#fff">Du học &amp; Thông tin</p><ul class="mt-4 grid gap-2.5">
+        <li><a href="tsc-high-school.html">THPT Canada – TSC High School (OSSD)</a></li><li><a href="../ho-so-visa.html">Tư vấn & Làm hồ sơ Visa Du học</a></li>
+        <li><a href="../bai-test.html">Bài test &amp; khảo sát</a></li><li><a href="../ve-elona.html">Về Elona</a></li><li><a href="../ve-elona.html#hoi-dap">Hỏi đáp</a></li></ul></div>
+      <div><p class="t-label" style="color:#fff">Liên hệ</p><div class="mt-4"><div class="e-ph e-ph--dark" style="min-height:150px"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg><div><b>Chờ bổ sung</b>Địa chỉ · Hotline/Zalo · Email · Giờ làm việc<br/>(điền tại assets/elona-config.js – tự hiển thị)</div></div></div></div>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(255,255,255,.1)"><div class="e-container flex flex-wrap items-center justify-between gap-3" style="padding-block:18px;font-size:.8125rem">
+    <span>© 2026 Elona Centre.</span><span class="e-pending">⏳ Tên pháp nhân · Số GCN ĐKDN – chờ bổ sung (SITE)</span></div></div>
+</footer><div class="e-mcta" data-wf-tag="CTA mobile cố định"><a class="e-btn e-btn--secondary" href="../bai-test.html#khao-sat">Khảo sát 8 câu</a><a class="e-btn e-btn--primary" href="#dang-ky">Đặt lịch tư vấn</a></div>
+<script src="../assets/elona-ds.js"></script>
+</body>
+</html>
