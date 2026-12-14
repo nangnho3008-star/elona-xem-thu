@@ -135,8 +135,10 @@
         <button type="button" class="kv-x" data-kv-close aria-label="Đóng">✕</button>
       </div>
       <div class="kv-dlg__body">
-        <ul class="kv-list" id="kv-learn-list"></ul>
-        <p class="mt-3.5 text-[13px] text-slate-500">Giáo trình đang được biên soạn. Khi có nội dung, mỗi mục ở trên sẽ mở ra bài học, tài liệu hoặc bài tập tương ứng.</p>
+        <div id="kv-lt" class="lt" hidden></div>
+        <p id="kv-learn-more" class="lt-group kv-learn-extra" hidden>Sắp có thêm</p>
+        <ul class="kv-list kv-learn-extra" id="kv-learn-list"></ul>
+        <p class="kv-learn-extra mt-3.5 text-[13px] text-slate-500">Giáo trình đang được biên soạn. Khi có nội dung, mỗi mục ở trên sẽ mở ra bài học, tài liệu hoặc bài tập tương ứng.</p>
       </div>
     </dialog>
 
@@ -213,6 +215,8 @@
   <script src="assets/elona-leads.js"></script>
   <script src="assets/elona.js"></script>
   <script src="assets/khu-vuc/kv-data.js"></script>
+  <script src="assets/khu-vuc/cau-hoi/danh-sach.js"></script>
+  <script src="assets/khu-vuc/kv-luyen-tap.js"></script>
   <script src="assets/khu-vuc/kv-app.js"></script>
 </body>
 </html>

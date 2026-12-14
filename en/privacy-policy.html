@@ -88,7 +88,7 @@
           </section>
           <section id="data" class="pt-10 first:pt-0">
             <h2 class="text-2xl font-extrabold tracking-tight scroll-mt-24"><span class="font-label text-sm font-bold text-teal mr-2">02</span>Information the website collects</h2>
-            <h3 class="mt-6 font-display text-lg font-bold">Information you enter in a form</h3><ul class="mt-3 space-y-2 list-disc pl-5 text-slate-600 leading-relaxed marker:text-teal"><li>Full name; phone / Zalo number; email (if provided).</li><li>Preferred contact channel (Zalo, KakaoTalk, WeChat, email or phone) and its ID if different from your phone number.</li><li>Program of interest, and any goal or note you add.</li><li>Preferred 1:1 consultation: format, date and time slot.</li><li>Placement test or orientation survey results — <strong>only if</strong> you send the form on the results screen.</li></ul><h3 class="mt-6 font-display text-lg font-bold">Information added automatically when you press “Send”</h3><ul class="mt-3 space-y-2 list-disc pl-5 text-slate-600 leading-relaxed marker:text-teal"><li>Time of sending, site language and the page the form is on.</li><li>Traffic source: campaign parameters (UTM) in the link, if any, and the page that referred you (referrer).</li><li>That you ticked the consent box.</li></ul><h3 class="mt-6 font-display text-lg font-bold">What the website does not collect</h3><ul class="mt-3 space-y-2 list-disc pl-5 text-slate-600 leading-relaxed marker:text-teal"><li>The placement test is scored in your browser; your answers are not sent to Elona unless you send the form.</li><li>The website has no document upload (passport, ID, transcripts…) and does not ask for payment details.</li><li>Please do not put sensitive information (health, finances, ID numbers) in the note field.</li></ul>
+            <h3 class="mt-6 font-display text-lg font-bold">Information you enter in a form</h3><ul class="mt-3 space-y-2 list-disc pl-5 text-slate-600 leading-relaxed marker:text-teal"><li>Full name; phone / Zalo number; email (if provided).</li><li>Preferred contact channel (Zalo, KakaoTalk, WeChat, email or phone) and its ID if different from your phone number.</li><li>Program of interest, and any goal or note you add.</li><li>Preferred 1:1 consultation: format, date and time slot.</li><li>Placement test or orientation survey results — <strong>only if</strong> you send the form on the results screen.</li><li>Student area: name, phone / Zalo, class and self-check exercise results — <strong>only if</strong> you enter your details and agree to send them to your teacher.</li></ul><h3 class="mt-6 font-display text-lg font-bold">Information added automatically when you press “Send”</h3><ul class="mt-3 space-y-2 list-disc pl-5 text-slate-600 leading-relaxed marker:text-teal"><li>Time of sending, site language and the page the form is on.</li><li>Traffic source: campaign parameters (UTM) in the link, if any, and the page that referred you (referrer).</li><li>That you ticked the consent box.</li></ul><h3 class="mt-6 font-display text-lg font-bold">What the website does not collect</h3><ul class="mt-3 space-y-2 list-disc pl-5 text-slate-600 leading-relaxed marker:text-teal"><li>The placement test is scored in your browser; your answers are not sent to Elona unless you send the form.</li><li>The website has no document upload (passport, ID, transcripts…) and does not ask for payment details.</li><li>Please do not put sensitive information (health, finances, ID numbers) in the note field.</li></ul>
           </section>
           <section id="purpose" class="pt-10 first:pt-0">
             <h2 class="text-2xl font-extrabold tracking-tight scroll-mt-24"><span class="font-label text-sm font-bold text-teal mr-2">03</span>How we use it</h2>
@@ -177,13 +177,18 @@
   </footer>
 
   <script>
-  /* Xoá dữ liệu Elona lưu trên trình duyệt này: đăng ký chưa gửi (localStorage), UTM và bài test dở (sessionStorage) */
+  /* Xoá dữ liệu Elona lưu trên trình duyệt này: đăng ký chưa gửi + dữ liệu Khu vực học viên (localStorage), UTM và bài test dở (sessionStorage) */
   (function () {
     var btn = document.getElementById('pv-clear'), msg = document.getElementById('pv-clear-msg');
     if (!btn) return;
     btn.addEventListener('click', function () {
       var n = 0;
       try { if (localStorage.getItem('elona-leads-outbox') !== null) n++; localStorage.removeItem('elona-leads-outbox'); } catch (e) {}
+      try {   /* Khu vực học viên: thông tin gửi kết quả, hàng chờ, kết quả bài tập tự chấm */
+        Object.keys(localStorage).forEach(function (k) {
+          if (k === 'elona-hoc-vien' || k === 'elona-ket-qua-cho' || k.indexOf('elona-luyen-tap') === 0) { localStorage.removeItem(k); n++; }
+        });
+      } catch (e) {}
       try {
         Object.keys(sessionStorage).forEach(function (k) {
           if (k === 'elona-utm' || k.indexOf('elona-placement') === 0) { sessionStorage.removeItem(k); n++; }

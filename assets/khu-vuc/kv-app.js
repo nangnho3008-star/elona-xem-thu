@@ -69,6 +69,11 @@
     $('#kv-learn-title').textContent = k.ten;
     $('#kv-learn-sub').textContent = k.capDo + ' · ' + k.chungChi;
     $('#kv-learn-list').innerHTML = MUC.map(item).join('');
+    // Bài tập tự chấm (nếu khóa đã có dữ liệu – xem kv-luyen-tap.js)
+    var coBT = window.KVLuyenTap && window.KVLuyenTap.co(k.ma);
+    $('#kv-dlg-learn').classList.toggle('kv-dlg--wide', !!coBT);
+    $('#kv-learn-more').hidden = !coBT;
+    if (window.KVLuyenTap) window.KVLuyenTap.mo(k.ma, $('#kv-lt'));
     openDialog($('#kv-dlg-learn'));
   }
 

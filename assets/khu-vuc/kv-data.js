@@ -32,7 +32,7 @@ window.KHOA_HOC = [
   // ----- TIẾNG HÀN -----
   { ma: 'KOR-TOPIK1-L1', ngonNgu: 'han', ten: 'Tiếng Hàn Sơ cấp 1', capDo: 'Sơ cấp 1', chungChi: 'TOPIK I', trangThai: 'unlocked',
     moTa: 'Hangul, phát âm và giao tiếp cơ bản: chào hỏi, giới thiệu, mua sắm, sinh hoạt hằng ngày.',
-    ghiChu: 'Giáo án 40 buổi đang được giáo viên duyệt.' },
+    ghiChu: 'Giáo án 24 buổi đang được giáo viên duyệt.' },
   { ma: 'KOR-TOPIK1-L2', ngonNgu: 'han', ten: 'Tiếng Hàn Sơ cấp 2', capDo: 'Sơ cấp 2', chungChi: 'TOPIK I', trangThai: 'locked',
     moTa: 'Mở rộng ngữ pháp và từ vựng sơ cấp, luyện đọc – nghe theo dạng TOPIK I.',
     ghiChu: 'Nội dung sẽ cập nhật sau Sơ cấp 1.' },
