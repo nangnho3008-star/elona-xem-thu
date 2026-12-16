@@ -11,6 +11,7 @@
 .bv-prose li + li { margin-top: .4em; }
 .bv-prose li::marker { color: #13A3A0; font-weight: 700; }
 .bv-prose [lang="ko"] { font-family: 'Noto Sans KR', 'Be Vietnam Pro', sans-serif; }
+[lang="zh-Hans"] { font-family: 'Noto Sans SC', 'Be Vietnam Pro', sans-serif; }
 .bv-prose code { padding: .1em .4em; border-radius: 6px; background: #EEF4FF; font-size: .9em; }
 .bv-table { overflow-x: auto; border: 1px solid #E2E8F0; border-radius: 18px; -webkit-overflow-scrolling: touch; }
 .bv-table table { width: 100%; border-collapse: collapse; font-size: .9375rem; line-height: 1.55; }
