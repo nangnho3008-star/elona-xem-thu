@@ -10,10 +10,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elona.edu.vn/bai-test.html" />
   </url>
   <url>
+    <loc>https://elona.edu.vn/bai-viet-am-cuoi-tieng-anh-nguoi-viet.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-am-cuoi-tieng-anh-nguoi-viet.html" />
+  </url>
+  <url>
     <loc>https://elona.edu.vn/bai-viet-binh-nguyen-trung-cap-tieng-han.html</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-binh-nguyen-trung-cap-tieng-han.html" />
+  </url>
+  <url>
+    <loc>https://elona.edu.vn/bai-viet-diem-tieng-anh-cao-khong-dam-noi.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-diem-tieng-anh-cao-khong-dam-noi.html" />
   </url>
   <url>
     <loc>https://elona.edu.vn/bai-viet-du-hoc-han-quoc-lap-ke-hoach-nguoc.html</loc>
@@ -22,10 +34,40 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-du-hoc-han-quoc-lap-ke-hoach-nguoc.html" />
   </url>
   <url>
+    <loc>https://elona.edu.vn/bai-viet-hoc-tu-vung-tieng-anh-theo-cum.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-hoc-tu-vung-tieng-anh-theo-cum.html" />
+  </url>
+  <url>
     <loc>https://elona.edu.vn/bai-viet-hoc-xong-so-cap-van-khong-dam-noi.html</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-hoc-xong-so-cap-van-khong-dam-noi.html" />
+  </url>
+  <url>
+    <loc>https://elona.edu.vn/bai-viet-ielts-bao-nhieu-la-du-lo-trinh.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-ielts-bao-nhieu-la-du-lo-trinh.html" />
+  </url>
+  <url>
+    <loc>https://elona.edu.vn/bai-viet-ielts-listening-paraphrase.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-ielts-listening-paraphrase.html" />
+  </url>
+  <url>
+    <loc>https://elona.edu.vn/bai-viet-ielts-speaking-tra-loi-hoc-thuoc.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-ielts-speaking-tra-loi-hoc-thuoc.html" />
+  </url>
+  <url>
+    <loc>https://elona.edu.vn/bai-viet-ielts-writing-task-2-mat-diem-o-dau.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-ielts-writing-task-2-mat-diem-o-dau.html" />
   </url>
   <url>
     <loc>https://elona.edu.vn/bai-viet-lich-hoc-ngoai-ngu-hoc-gian-cach.html</loc>
@@ -40,6 +82,12 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-luyen-nghe-topik-chu-dong.html" />
   </url>
   <url>
+    <loc>https://elona.edu.vn/bai-viet-mat-goc-tieng-anh-nguoi-di-lam.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-mat-goc-tieng-anh-nguoi-di-lam.html" />
+  </url>
+  <url>
     <loc>https://elona.edu.vn/bai-viet-phat-am-hangul-loi-thuong-gap.html</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -50,6 +98,18 @@
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-phu-huynh-con-hoc-tieng-han-khi-nao.html" />
+  </url>
+  <url>
+    <loc>https://elona.edu.vn/bai-viet-tieng-anh-cong-so-5-tinh-huong.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-tieng-anh-cong-so-5-tinh-huong.html" />
+  </url>
+  <url>
+    <loc>https://elona.edu.vn/bai-viet-tieng-anh-hoc-thuat-chuong-trinh-quoc-te.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://elona.edu.vn/bai-viet-tieng-anh-hoc-thuat-chuong-trinh-quoc-te.html" />
   </url>
   <url>
     <loc>https://elona.edu.vn/bai-viet-topik-1-hay-topik-2-chon-ky-thi.html</loc>
