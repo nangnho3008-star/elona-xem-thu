@@ -5,10 +5,10 @@ window.ELONA_KT_DATA = {
  "center": "Elona Language Center",
  "generated_date": "2026-12-07",
  "languages": [
-  "English",
   "Korean",
-  "Chinese",
-  "Vietnamese"
+  "Vietnamese",
+  "English",
+  "Chinese"
  ],
  "students": [
   {
@@ -62,48 +62,129 @@ window.ELONA_KT_DATA = {
  ],
  "courses": [
   {
-   "course_id": "KOR-TOPIK1-L1",
+   "course_id": "KOR-INTRO",
    "language": "Korean",
-   "level_code": "TOPIK1-L1",
-   "course_name": "Tiếng Hàn Sơ cấp 1 (TOPIK I)",
-   "target_cert": "TOPIK I",
+   "level_code": "INTRO",
+   "course_name": "Tiếng Hàn Nhập môn (Bảng chữ cái & Phát âm)",
+   "target_cert": "Nền tảng phát âm",
    "level_order": 1,
    "is_published": true
   },
   {
-   "course_id": "KOR-TOPIK1-L2",
+   "course_id": "KOR-TOPIK1-L1",
    "language": "Korean",
-   "level_code": "TOPIK1-L2",
-   "course_name": "Tiếng Hàn Sơ cấp 2 (TOPIK I)",
-   "target_cert": "TOPIK I",
+   "level_code": "TOPIK1",
+   "course_name": "Tiếng Hàn Sơ cấp (TOPIK I: Cấp 1–2)",
+   "target_cert": "TOPIK 1–2",
    "level_order": 2,
    "is_published": true
   },
   {
    "course_id": "KOR-TOPIK2-L3",
    "language": "Korean",
-   "level_code": "TOPIK2-L3",
-   "course_name": "Tiếng Hàn Trung cấp 3 (TOPIK II)",
-   "target_cert": "TOPIK II",
+   "level_code": "TOPIK2-34",
+   "course_name": "Tiếng Hàn Trung cấp (TOPIK II: Cấp 3–4)",
+   "target_cert": "TOPIK 3–4",
    "level_order": 3,
+   "is_published": true
+  },
+  {
+   "course_id": "KOR-TOPIK2-L5",
+   "language": "Korean",
+   "level_code": "TOPIK2-56",
+   "course_name": "Tiếng Hàn Cao cấp (TOPIK II: Cấp 5–6)",
+   "target_cert": "TOPIK 5–6",
+   "level_order": 4,
+   "is_published": true
+  },
+  {
+   "course_id": "KOR-1V1",
+   "language": "Korean",
+   "level_code": "1:1",
+   "course_name": "Tiếng Hàn Giao tiếp 1:1 qua Zoom (GV Bản ngữ)",
+   "target_cert": "Giao tiếp chuyên sâu",
+   "level_order": 5,
+   "is_published": true
+  },
+  {
+   "course_id": "VIE-KIDS",
+   "language": "Vietnamese",
+   "level_code": "KIDS",
+   "course_name": "Tiếng Việt cho trẻ em (Cơ bản A1 – Trung cấp B2)",
+   "target_cert": "Lộ trình A1–B2",
+   "level_order": 1,
+   "is_published": true
+  },
+  {
+   "course_id": "VIE-LV-1",
+   "language": "Vietnamese",
+   "level_code": "LV1",
+   "course_name": "Tiếng Việt cho người nước ngoài – Bậc 1 (A1)",
+   "target_cert": "Cơ bản (A1)",
+   "level_order": 2,
+   "is_published": true
+  },
+  {
+   "course_id": "VIE-LV-2",
+   "language": "Vietnamese",
+   "level_code": "LV2",
+   "course_name": "Tiếng Việt cho người nước ngoài – Bậc 2 (A2)",
+   "target_cert": "Sơ cấp (A2)",
+   "level_order": 3,
+   "is_published": true
+  },
+  {
+   "course_id": "VIE-LV-3",
+   "language": "Vietnamese",
+   "level_code": "LV3",
+   "course_name": "Tiếng Việt cho người nước ngoài – Bậc 3 (B1–B2)",
+   "target_cert": "Trung cấp (B1–B2)",
+   "level_order": 4,
+   "is_published": true
+  },
+  {
+   "course_id": "VIE-1V1",
+   "language": "Vietnamese",
+   "level_code": "1:1",
+   "course_name": "Tiếng Việt Giao tiếp thực tế & Trực tuyến 1:1",
+   "target_cert": "Người lớn (Sơ–Cao cấp)",
+   "level_order": 5,
+   "is_published": true
+  },
+  {
+   "course_id": "ENG-KIDS-12",
+   "language": "English",
+   "level_code": "P1-2",
+   "course_name": "Tiếng Anh Tiểu học Lớp 1–2 (CEFR A1)",
+   "target_cert": "CEFR A1",
+   "level_order": 1,
+   "is_published": true
+  },
+  {
+   "course_id": "ENG-KIDS-35",
+   "language": "English",
+   "level_code": "P3-5",
+   "course_name": "Tiếng Anh Tiểu học Lớp 3–5 (CEFR A2)",
+   "target_cert": "CEFR A2",
+   "level_order": 2,
    "is_published": true
   },
   {
    "course_id": "ENG-FOUND-A1",
    "language": "English",
    "level_code": "A1",
-   "course_name": "Tiếng Anh Nền tảng (CEFR A1)",
+   "course_name": "Tiếng Anh Nền tảng (Foundation / CEFR A1)",
    "target_cert": "CEFR A1",
-   "level_order": 1,
+   "level_order": 3,
    "is_published": true
   },
   {
    "course_id": "ENG-IELTS-B1",
    "language": "English",
    "level_code": "B1",
-   "course_name": "Tiếng Anh Luyện thi IELTS (Band 5.0-6.0)",
+   "course_name": "Tiếng Anh Luyện thi IELTS (Band 5.0–6.0)",
    "target_cert": "IELTS",
-   "level_order": 2,
+   "level_order": 4,
    "is_published": true
   },
   {
@@ -112,7 +193,16 @@ window.ELONA_KT_DATA = {
    "level_code": "B2",
    "course_name": "Tiếng Anh Luyện thi IELTS (Band 6.5+)",
    "target_cert": "IELTS",
-   "level_order": 3,
+   "level_order": 5,
+   "is_published": true
+  },
+  {
+   "course_id": "ENG-1V1",
+   "language": "English",
+   "level_code": "1:1",
+   "course_name": "Tiếng Anh Trực tuyến 1:1 theo yêu cầu",
+   "target_cert": "Lộ trình cá nhân hóa",
+   "level_order": 6,
    "is_published": true
   },
   {
@@ -143,30 +233,12 @@ window.ELONA_KT_DATA = {
    "is_published": true
   },
   {
-   "course_id": "VIE-LV-1",
-   "language": "Vietnamese",
-   "level_code": "LV1",
-   "course_name": "Tiếng Việt cho người nước ngoài - Bậc 1",
-   "target_cert": "Tiếng Việt Bậc 1-6",
-   "level_order": 1,
-   "is_published": true
-  },
-  {
-   "course_id": "VIE-LV-2",
-   "language": "Vietnamese",
-   "level_code": "LV2",
-   "course_name": "Tiếng Việt cho người nước ngoài - Bậc 2",
-   "target_cert": "Tiếng Việt Bậc 1-6",
-   "level_order": 2,
-   "is_published": true
-  },
-  {
-   "course_id": "VIE-LV-3",
-   "language": "Vietnamese",
-   "level_code": "LV3",
-   "course_name": "Tiếng Việt cho người nước ngoài - Bậc 3",
-   "target_cert": "Tiếng Việt Bậc 1-6",
-   "level_order": 3,
+   "course_id": "CHN-COMM",
+   "language": "Chinese",
+   "level_code": "COMM",
+   "course_name": "Tiếng Trung Cơ bản & Giao tiếp thực tế",
+   "target_cert": "Phản xạ giao tiếp",
+   "level_order": 4,
    "is_published": true
   }
  ],

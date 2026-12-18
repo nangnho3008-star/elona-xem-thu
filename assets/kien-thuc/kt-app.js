@@ -11,7 +11,7 @@
   var DATA = window.ELONA_KT_DATA, FREE = window.ELONA_KT_FREE, ACCESS = window.ElonaAccess;
   if (!DATA || !FREE || !ACCESS) return;
 
-  var LANGS = ['English', 'Korean', 'Chinese', 'Vietnamese'];
+  var LANGS = ['Korean', 'Vietnamese', 'English', 'Chinese'];
   var PROGRAM_OF = { English: 'Tiếng Anh', Korean: 'Tiếng Hàn', Chinese: 'Tiếng Trung', Vietnamese: 'Tiếng Việt' };
   var TEST_HASH = { English: 'test-en', Korean: 'test-kr', Chinese: 'test-cn', Vietnamese: 'test-vn' };
   var TODAY = (function () {                                   // ?today=YYYY-MM-DD chỉ để kiểm thử
@@ -164,13 +164,18 @@
     var list = DATA.courses.filter(function (c) { return c.is_published !== false && langMatch(c.language) && excludeIds.indexOf(c.course_id) < 0; })
       .sort(function (x, y) { return LANGS.indexOf(x.language) - LANGS.indexOf(y.language) || x.level_order - y.level_order; });
     if (!list.length) return '';
-    return '<h3 class="mt-14 text-xl font-bold">' + (state.student ? 'Khóa học khác bạn có thể đăng ký' : 'Danh mục khóa học') + '</h3>' +
-      '<ul class="mt-5 grid md:grid-cols-2 gap-3">' + list.map(function (c) {
-        var a = ACCESS.getCourseAccessState(state.student, c.course_id, DATA, TODAY);
-        return '<li class="kt-row" data-state="' + a.state + '">' + langChip(c.language) + '<div class="min-w-0"><p class="font-semibold leading-snug">' + esc(c.course_name) + '</p>' +
-          '<p class="text-xs text-slate-500">' + esc(c.target_cert) + ' · ' + a.label + '</p></div>' +
-          '<a href="#dang-ky" class="kt-link" data-register="' + esc(c.language) + '" data-course="' + esc(c.course_id) + '" data-intent="Đăng ký">Đăng ký</a></li>';
-      }).join('') + '</ul>';
+    var row = function (c) {
+      var a = ACCESS.getCourseAccessState(state.student, c.course_id, DATA, TODAY);
+      return '<li class="kt-row" data-state="' + a.state + '">' + langChip(c.language) + '<div class="min-w-0"><p class="font-semibold leading-snug">' + esc(c.course_name) + '</p>' +
+        '<p class="text-xs text-slate-500">' + esc(c.target_cert) + ' · ' + a.label + '</p></div>' +
+        '<a href="#dang-ky" class="kt-link" data-register="' + esc(c.language) + '" data-course="' + esc(c.course_id) + '" data-intent="Đăng ký">Đăng ký</a></li>';
+    };
+    var groups = LANGS.map(function (L) {     // mỗi ngôn ngữ một nhóm, có tiêu đề riêng
+      var items = list.filter(function (c) { return c.language === L; });
+      return items.length ? '<h4 class="mt-8 text-base font-bold text-navy">Khóa học ' + FREE[L].name + ' <span class="font-label text-xs font-semibold text-slate-400">· ' + items.length + ' khóa</span></h4>' +
+        '<ul class="mt-3 grid md:grid-cols-2 gap-3">' + items.map(row).join('') + '</ul>' : '';
+    }).join('');
+    return '<h3 class="mt-14 text-xl font-bold">' + (state.student ? 'Khóa học khác bạn có thể đăng ký' : 'Danh mục khóa học') + '</h3>' + groups;
   }
 
   function renderHub() {
