@@ -208,27 +208,27 @@ window.ELONA_KT_DATA = {
   {
    "course_id": "CHN-HSK-1",
    "language": "Chinese",
-   "level_code": "HSK1",
-   "course_name": "Tiếng Trung HSK 1",
-   "target_cert": "HSK 1",
+   "level_code": "HSK1-2",
+   "course_name": "Tiếng Trung Sơ cấp (HSK 1–2)",
+   "target_cert": "HSK 1–2",
    "level_order": 1,
-   "is_published": true
-  },
-  {
-   "course_id": "CHN-HSK-2",
-   "language": "Chinese",
-   "level_code": "HSK2",
-   "course_name": "Tiếng Trung HSK 2",
-   "target_cert": "HSK 2",
-   "level_order": 2,
    "is_published": true
   },
   {
    "course_id": "CHN-HSK-3",
    "language": "Chinese",
-   "level_code": "HSK3",
-   "course_name": "Tiếng Trung HSK 3",
-   "target_cert": "HSK 3",
+   "level_code": "HSK3-4",
+   "course_name": "Tiếng Trung Trung cấp (HSK 3–4)",
+   "target_cert": "HSK 3–4",
+   "level_order": 2,
+   "is_published": true
+  },
+  {
+   "course_id": "CHN-HSK-5",
+   "language": "Chinese",
+   "level_code": "HSK5-6",
+   "course_name": "Tiếng Trung Cao cấp (HSK 5–6)",
+   "target_cert": "HSK 5–6",
    "level_order": 3,
    "is_published": true
   },
@@ -378,7 +378,7 @@ window.ELONA_KT_DATA = {
   {
    "enrollment_id": "ENR-1012",
    "student_id": "STU-0008",
-   "course_id": "CHN-HSK-2",
+   "course_id": "CHN-HSK-1",
    "language": "Chinese",
    "unlock_status": "expired",
    "unlocked_at": "2026-08-01",
