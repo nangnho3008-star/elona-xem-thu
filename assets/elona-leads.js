@@ -84,12 +84,12 @@ var ELONA_LEADS_CONFIG = {
   /* ------------------------------------------------------------ 5. CHƯƠNG TRÌNH → MÃ CHUẨN
      Mọi nhãn hiển thị (VI/EN/KR/ZH) quy về 1 mã + tên chuẩn tiếng Việt để lọc trên Google Sheets. */
   programs: [
-    { code: 'en',      vi: 'Tiếng Anh',   aliases: ['English', '영어', '자녀 영어 과정', '英语课程'] },
-    { code: 'kr',      vi: 'Tiếng Hàn',   aliases: ['Korean', '한국어', '韩语课程'] },
-    { code: 'cn',      vi: 'Tiếng Trung', aliases: ['Chinese', '중국어'] },
-    { code: 'vn',      vi: 'Tiếng Việt',  aliases: ['Vietnamese', '베트남어', '한국인을 위한 베트남어 과정', '자녀 베트남어 과정', '越南语课程'] },
-    { code: 'tsc',     vi: 'THPT Canada – TSC High School (OSSD)', aliases: ['TSC High School Online Secondary Program (OSSD)', '캐나다 고등학교 연계 과정 – TSC High School (OSSD)', 'TSC High School 加拿大高中课程（OSSD）'] },
-    { code: 'visa',    vi: 'Tư vấn & Làm hồ sơ Visa Du học', aliases: ['Study Abroad & Student Visa Application Support', '유학 비자 서류 상담 및 준비 지원'] },
+    { code: 'en',      vi: 'Tiếng Anh',   aliases: ['English', '영어', '자녀 영어 과정', '英语课程', '英语'] },
+    { code: 'kr',      vi: 'Tiếng Hàn',   aliases: ['Korean', '한국어', '韩语课程', '韩语'] },
+    { code: 'cn',      vi: 'Tiếng Trung', aliases: ['Chinese', '중국어', '中文'] },
+    { code: 'vn',      vi: 'Tiếng Việt',  aliases: ['Vietnamese', '베트남어', '한국인을 위한 베트남어 과정', '자녀 베트남어 과정', '越南语课程', '越南语'] },
+    { code: 'tsc',     vi: 'THPT Canada – TSC High School (OSSD)', aliases: ['TSC High School Online Secondary Program (OSSD)', '캐나다 고등학교 연계 과정 – TSC High School (OSSD)', 'TSC High School 加拿大高中课程（OSSD）', 'TSC High School 加拿大高中线上课程（OSSD）'] },
+    { code: 'visa',    vi: 'Tư vấn & Làm hồ sơ Visa Du học', aliases: ['Study Abroad & Student Visa Application Support', '유학 비자 서류 상담 및 준비 지원', '留学与学生签证申请材料咨询'] },
     { code: 'general', vi: 'Tư vấn tổng hợp', aliases: ['General Consultation', '종합 상담', '综合咨询'] }
   ],
 
@@ -131,7 +131,7 @@ var ELONA_LEADS_CONFIG = {
   storage: { outboxKey: 'elona-leads-outbox', utmKey: 'elona-utm', maxItems: 20, maxAgeDays: 14 },
 
   /* ------------------------------------------------------------ 8. CHÍNH SÁCH BẢO MẬT (liên kết ở ô đồng ý; đường dẫn tính từ gốc website) */
-  privacyUrl: { vi: 'chinh-sach-bao-mat.html', en: 'en/privacy-policy.html', ko: 'en/privacy-policy.html', zh: 'en/privacy-policy.html' }
+  privacyUrl: { vi: 'chinh-sach-bao-mat.html', en: 'en/privacy-policy.html', ko: 'ko/privacy-policy.html', zh: 'zh/privacy-policy.html' }
 };
 if (typeof module !== 'undefined') module.exports = ELONA_LEADS_CONFIG;   // cho công cụ build/kiểm tra (Node)
 
@@ -195,7 +195,7 @@ if (typeof document !== 'undefined') (() => {
       booking: '희망 1:1 상담 일정', mode: '상담 방식', date: '날짜', slot: '시간', flexibleDate: '상관없음', flexibleSlot: '시간 무관',
       tzNote: '베트남 시간(GMT+7) 기준입니다. Elona가 연락드려 일정을 확정합니다.', external: '또는 온라인 예약 캘린더에서 직접 선택', addressAt: '주소',
       note: '목표 또는 문의 내용', notePh: '예: 자녀 영어 과정 문의, 베트남어 초급…',
-      consent: 'Elona가 상담을 위해 위 정보를 사용하는 것에 동의합니다.', policy: '개인정보 처리방침 (영문)',
+      consent: 'Elona가 상담을 위해 위 정보를 사용하는 것에 동의합니다.', policy: '개인정보 처리방침',
       sending: '전송 중…', errSummary: '표시된 {n}개 항목을 확인해 주십시오.',
       errName: '성함을 입력해 주십시오.', errPhoneEmpty: '연락처를 입력해 주십시오.',
       errPhone: '올바른 전화번호를 입력해 주십시오. 예: +82 10 1234 5678',
@@ -215,7 +215,7 @@ if (typeof document !== 'undefined') (() => {
       booking: '希望的一对一咨询时间', mode: '方式', date: '日期', slot: '时间段', flexibleDate: '都可以', flexibleSlot: '任何时间都可以',
       tzNote: '以越南时间（GMT+7）为准。Elona 会再与您联系确认时间。', external: '或在线上预约日历中自行选择空闲时间', addressAt: '地址',
       note: '学习目标 / 备注', notePh: '例如：零基础学越南语，希望能日常交流',
-      consent: '我同意 Elona 使用以上信息与我联系咨询。', policy: '隐私政策（英文）',
+      consent: '我同意 Elona 使用以上信息与我联系咨询。', policy: '隐私政策',
       sending: '正在提交…', errSummary: '请检查已标出的 {n} 项。',
       errName: '请填写姓名。', errPhoneEmpty: '请填写电话号码。',
       errPhone: '电话号码格式不正确，请加上国家区号，例如：+86 138 0000 0000 或 +84 90 123 4567。',

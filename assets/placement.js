@@ -11,7 +11,7 @@
   const { questionsData: Q, resultRules: R, placementConfig: CFG, PROGRAM } = DATA;
 
   // ------------------------------------------------------------------ chuỗi giao diện theo ngôn ngữ trang (<html lang>)
-  // Nội dung bài test/khảo sát được dịch trong assets/placement-i18n.js (nạp trước tệp này trên trang /en/, /ko/).
+  // Nội dung bài test/khảo sát được dịch trong assets/placement-i18n.js (nạp trước tệp này trên trang /en/, /ko/, /zh/).
   const PAGE_LANG = (document.documentElement.lang || 'vi').slice(0, 2);
   const UI = {
     vi: {
@@ -97,6 +97,34 @@
       cFirst: '테스트나 설문 먼저 하기',
       fTitleResult: '결과 저장 및 1:1 상담 예약', fTitleContact: '상담 예약 정보',
       fSubResult: '상담 담당자가 미리 준비할 수 있도록 결과가 함께 전송됩니다.', fSubContact: '성함과 연락처만 입력하시면 됩니다. 나머지 항목은 비워 두셔도 됩니다.'
+    },
+    zh: {
+      blank: '（空格）', meta: (n, m) => `${n} 题 · 约 ${m} 分钟`, resume: '继续未完成的测试', startSurvey: '开始问卷', startTest: '开始测试',
+      qOf: (i, n) => `第 ${i}/${n} 题`, doing: (i, n) => `正在做第 ${i}/${n} 题`, contactOnly: '只想预约 1:1 咨询——不做测试',
+      justDone: t => `您刚刚完成了${t}。`, kept: '结果在本次会话中保留。', viewResult: '查看结果',
+      change: '更换测试', changeSuffix: '', progress: '答题进度', prev: '上一题',
+      tip: t => `提示：按 ${t ? '<kbd>A</kbd>–<kbd>D</kbd>（或 <kbd>1</kbd>–<kbd>4</kbd>）' : '数字 <kbd>1</kbd>、<kbd>2</kbd>、<kbd>3</kbd>…'} 选择，按 <kbd>Enter</kbd> 进入下一题。`,
+      metaTest: n => `${n} 道选择题 · 每题 1 分`, metaSurvey: n => `${n} 题 · 选择最符合的选项`,
+      qLabel: (i, n) => `第 ${i} 题 <span class="font-normal text-slate-500">/ ${n}</span>`, answered: (a, n) => `已答 ${a}/${n}`, answeredAria: (a, n) => `共 ${n} 题，已答 ${a} 题`,
+      surveyQ: i => `问卷 · 第 ${i} 题`, seeResult: '查看结果', finishTest: '完成并查看结果', finishSurvey: '查看建议路径', next: '下一题',
+      pick: '请选择一个答案后继续。', division: n => `${n}部`, startHere: '从这里开始',
+      book: '预约免费 1:1 咨询', other: '选择其他测试 / 问卷', copy: '复制结果摘要', copied: '已复制 ✓',
+      copyFail: '未能复制——请截图保存结果',
+      strong: s => `优势：${s}。`, weak: s => `建议优先加强：${s}。`, reviewN: n => `查看 ${n} 道答错的题`, qSkill: (i, s) => `第 ${i} 题 · ${s}`,
+      chosen: '您的答案：', correct: '正确答案：', allRight: '您全部答对了。',
+      sumScore: (t, s, n) => `${t}：答对 ${s}/${n} 题`, sumLevel: '参考水平：', sumPath: '建议路径：',
+      refHead: t => `参考结果 · ${t}`, correctWord: '题正确', skills: '能力概要', pathHead: 'Elona Centre 建议学习路径',
+      divLink: n => `查看${n}部详情`, againTest: '重新测试', againSurvey: '重新填写问卷',
+      profile: { role: '填写人', grade: '年级 / 年龄', goal: '目标', targetLang: '语言', langLevel: '水平', timeline: '时间', docs: '学业材料', priority: '优先事项' },
+      surveySum: t => `方向问卷——建议类别：${t}`, surveyTitle: '留学与 TSC High School 方向问卷',
+      surveyHead: '建议路径 · 方向问卷', why: '为什么建议这个方向',
+      surveyDisclaimer: '建议基于您提供的信息。正式路径在 1:1 咨询和实际材料评估后商定；留学申请的审批结果由主管机关决定。',
+      cEyebrow: '1:1 咨询', cTitle: '预约 Elona 1:1 咨询',
+      cText: '您可以直接预约。如果有时间，先做一项测试（约 6–8 分钟）或方向问卷（约 3 分钟），咨询时可以直接谈重点。我们以中文文字回复；面谈以越南语或英语进行。',
+      cSteps: [['发送联系方式', '选择您最方便的联系渠道。'], ['Elona 联系您安排时间', '在办公时间内，通过您选择的渠道联系。'], ['1:1 咨询与入学评估', '沟通目标、评估水平并建议学习路径。']],
+      cFirst: '先做测试或问卷',
+      fTitleResult: '保存结果并预约 1:1 咨询', fTitleContact: '预约咨询信息',
+      fSubResult: '您的结果会一并发送，方便顾问在咨询前做好准备。', fSubContact: '只需填写姓名和电话 / Zalo，其他项可以留空。'
     }
   };
   const T = UI[PAGE_LANG] || UI.vi;
