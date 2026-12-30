@@ -47,8 +47,31 @@
       <a href="index.html" class="flex items-center gap-2 shrink-0" aria-label="Elona – 首页">
         <img src="../assets/logo.png" alt="Elona" class="h-11 w-auto object-contain" />
       </a>
-      <nav class="hidden lg:flex items-center gap-4 xl:gap-7 text-[13px] xl:text-sm font-medium text-slate-600" aria-label="主菜单">
-        <a href="language-programs.html" class="hover:text-brand whitespace-nowrap">语言课程</a><a href="tsc-high-school.html" class="hover:text-brand whitespace-nowrap">TSC High School（OSSD）</a><a href="study-abroad-visa.html" class="hover:text-brand whitespace-nowrap">留学与签证</a><a href="placement-test.html" class="hover:text-brand whitespace-nowrap">水平测试</a><a href="vietnamese-column.html" class="hover:text-brand whitespace-nowrap text-brand hidden xl:inline">越南语专栏</a><a href="about.html" class="hover:text-brand whitespace-nowrap">关于 Elona</a>
+      <nav class="hidden lg:flex items-center gap-4 xl:gap-7 text-sm font-medium text-slate-600 whitespace-nowrap" aria-label="主菜单">
+        <div class="nav-drop">
+          <button class="flex items-center gap-1 hover:text-brand" aria-haspopup="true">语言课程
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+          </button>
+          <div class="nav-drop-panel absolute left-1/2 -translate-x-1/2 top-full pt-3 w-72">
+            <div class="rounded-2xl bg-white shadow-lift border border-slate-100 p-2">
+              <a href="english.html" class="flex items-center gap-3 rounded-xl px-3 py-2.5 hover:bg-ice/60 transition">
+                <span class="font-label h-8 w-11 shrink-0 rounded-lg bg-brand-50 text-brand grid place-items-center text-[10px] font-bold">EN</span>
+                <span class="text-sm font-semibold text-navy">英语课程</span>
+              </a><a href="korean.html" class="flex items-center gap-3 rounded-xl px-3 py-2.5 hover:bg-ice/60 transition">
+                <span class="font-label h-8 w-11 shrink-0 rounded-lg bg-teal-50 text-teal grid place-items-center text-[10px] font-bold">KR</span>
+                <span class="text-sm font-semibold text-navy">韩语课程</span>
+              </a><a href="chinese.html" class="flex items-center gap-3 rounded-xl px-3 py-2.5 hover:bg-ice/60 transition">
+                <span class="font-label h-8 w-11 shrink-0 rounded-lg bg-rose-50 text-rose-600 grid place-items-center text-[10px] font-bold">CN</span>
+                <span class="text-sm font-semibold text-navy">中文课程</span>
+              </a><a href="vietnamese.html" class="flex items-center gap-3 rounded-xl px-3 py-2.5 hover:bg-ice/60 transition">
+                <span class="font-label h-8 w-11 shrink-0 rounded-lg bg-gold-50 text-amber-700 grid place-items-center text-[10px] font-bold">VN</span>
+                <span class="text-sm font-semibold text-navy">越南语课程</span>
+              </a>
+              <a href="language-programs.html" class="mt-1 block rounded-xl border-t border-slate-100 px-3 pt-3 pb-2 text-xs font-semibold text-brand hover:underline">查看全部语言课程 →</a>
+            </div>
+          </div>
+        </div>
+        <a href="tsc-high-school.html" class="hover:text-brand">加拿大高中</a><a href="study-abroad-visa.html" class="hover:text-brand">留学与签证</a><a href="placement-test.html" class="hover:text-brand">水平测试</a><a href="vietnamese-column.html" class="hover:text-brand text-brand hidden xl:inline">越南语专栏</a><a href="about.html" class="hover:text-brand">关于 Elona</a><a href="index.html#faq" class="hover:text-brand hidden xl:inline">常见问题</a>
       </nav>
       <div class="flex items-center gap-2">
         <div class="nav-drop hidden sm:block">
@@ -67,7 +90,7 @@
     </div>
     <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-100 bg-white px-5 py-4 text-sm font-medium text-slate-700">
       <div class="grid grid-cols-2 gap-2 pb-3 mb-2 border-b border-slate-100"><a href="../bai-viet-xung-ho-tieng-viet-nguoi-nuoc-ngoai.html" lang="vi" hreflang="vi" class="font-label rounded-lg border px-3 py-2 text-center text-xs font-bold border-slate-200 text-slate-600">VI · Tiếng Việt</a><a href="../en/vn-xung-ho-tieng-viet-nguoi-nuoc-ngoai.html" lang="en" hreflang="en" class="font-label rounded-lg border px-3 py-2 text-center text-xs font-bold border-slate-200 text-slate-600">EN · English</a><a href="../ko/vn-xung-ho-tieng-viet-nguoi-nuoc-ngoai.html" lang="ko" hreflang="ko" class="font-label rounded-lg border px-3 py-2 text-center text-xs font-bold border-slate-200 text-slate-600">KO · 한국어</a><a href="../zh/vn-xung-ho-tieng-viet-nguoi-nuoc-ngoai.html" lang="zh-Hans" hreflang="zh-Hans" class="font-label rounded-lg border px-3 py-2 text-center text-xs font-bold border-navy bg-navy text-white">ZH · 简体中文</a></div>
-      <a href="language-programs.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">语言课程</a><a href="tsc-high-school.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">TSC High School（OSSD）</a><a href="study-abroad-visa.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">留学与签证</a><a href="placement-test.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">水平测试</a><a href="vietnamese-column.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60 text-brand font-semibold">越南语专栏</a><a href="about.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">关于 Elona</a>
+      <p class="font-label px-3 pb-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">语言课程</p><a href="english.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">英语课程</a><a href="korean.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">韩语课程</a><a href="chinese.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">中文课程</a><a href="vietnamese.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">越南语课程</a><p class="font-label mt-3 px-3 pb-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">升学与留学</p><a href="tsc-high-school.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">TSC High School 加拿大高中线上课程（OSSD）</a><a href="study-abroad-visa.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">留学与学生签证申请材料咨询</a><div class="my-2 border-t border-slate-100"></div><a href="placement-test.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">水平测试与方向问卷</a><a href="vietnamese-column.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60 text-brand font-semibold">越南语学习专栏</a><a href="teachers.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">教师团队</a><a href="about.html" class="block rounded-lg px-3 py-2 hover:bg-ice/60">关于 Elona</a><a href="index.html#faq" class="block rounded-lg px-3 py-2 hover:bg-ice/60">常见问题</a>
     </div>
   </header>
 
@@ -217,7 +240,7 @@
       </div>
       <div>
         <p class="font-label text-xs font-semibold uppercase tracking-wider text-white">课程</p>
-        <ul class="mt-4 space-y-2.5 text-sm"><li><a href="vietnamese.html" class="hover:text-white">越南语课程</a></li><li><a href="english.html" class="hover:text-white">英语课程</a></li><li><a href="korean.html" class="hover:text-white">韩语课程</a></li><li><a href="chinese.html" class="hover:text-white">中文课程</a></li></ul>
+        <ul class="mt-4 space-y-2.5 text-sm"><li><a href="english.html" class="hover:text-white">英语课程</a></li><li><a href="korean.html" class="hover:text-white">韩语课程</a></li><li><a href="chinese.html" class="hover:text-white">中文课程</a></li><li><a href="vietnamese.html" class="hover:text-white">越南语课程</a></li></ul>
       </div>
       <div>
         <p class="font-label text-xs font-semibold uppercase tracking-wider text-white">升学规划</p>
