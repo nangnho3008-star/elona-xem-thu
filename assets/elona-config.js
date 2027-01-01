@@ -14,7 +14,7 @@ var ELONA_SITE = {
   contact: {
     address:  'Nhà số 236, Đường Hoàng Công Chất, Phường Phú Diễn, Hà Nội',
     mapUrl:   'https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20s%E1%BB%91%20236%2C%20%C4%90%C6%B0%E1%BB%9Dng%20Ho%C3%A0ng%20C%C3%B4ng%20Ch%E1%BA%A5t%2C%20Ph%C6%B0%E1%BB%9Dng%20Ph%C3%BA%20Di%E1%BB%85n%2C%20H%C3%A0%20N%E1%BB%99i',   // đang là link tìm kiếm theo địa chỉ – có thể thay bằng link ghim Google Maps chính thức
-    hotline:  '0353 064 297',   // số TẠM THỜI (12/2026) – đổi tại đây khi có hotline chính thức → footer + nút "Gọi điện" (tel:)
+    hotline:  '0878 818 226',   // hotline trung tâm (01/2027) – đổi tại đây → footer + nút "Gọi điện" (tel:)
     zalo:     '0353 064 297',   // TẠM THỜI: Zalo cá nhân của quản lý – thay bằng Zalo / Zalo OA của trung tâm khi tạo xong → nút "Zalo" (https://zalo.me/…)
     email:    'elonalanguage@gmail.com',   // → footer + nút "Email" (mailto:)
     // Giờ làm việc: ghi theo từng ngôn ngữ (thiếu ngôn ngữ nào thì dùng bản tiếng Việt).
